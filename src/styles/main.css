@@ -1,0 +1,117 @@
+/*
+ * Top Star CRM — styles
+ *
+ * 1. tokens.css      Design tokens from Figma (CSS variables, light + dark).
+ * 2. theme           Tailwind theme built from those tokens, so utilities
+ *                    like bg-surface-raised, text-ink-muted, rounded-lg,
+ *                    text-title-2 and shadow-sm match Figma exactly.
+ * 3. components.css  One class family per Figma component (ts-btn, ts-card,
+ *                    ts-nav …). Each maps to one React component later.
+ *
+ * Pages use the component classes for components and Tailwind utilities
+ * for layout (grid, flex, gaps, breakpoints).
+ */
+@import url('https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap');
+@import 'tailwindcss';
+@import './tokens.css';
+@import './components.css';
+@import './areas/signin-payment.css';
+@import './areas/instructor.css';
+
+/* Breakpoints (min width): tablet 768, laptop 1024 (sidebar appears), desktop 1440. */
+@theme {
+  --breakpoint-*: initial;
+  --breakpoint-tablet: 48rem;
+  --breakpoint-laptop: 64rem;
+  --breakpoint-desktop: 90rem;
+
+  --font-sans: 'Figtree', 'Segoe UI', system-ui, -apple-system, sans-serif;
+
+  /* Type styles (Figma text styles) */
+  --text-display: 32px;
+  --text-display--line-height: 40px;
+  --text-display--letter-spacing: -0.02em;
+  --text-display--font-weight: 700;
+  --text-title-1: 24px;
+  --text-title-1--line-height: 32px;
+  --text-title-1--letter-spacing: -0.01em;
+  --text-title-1--font-weight: 700;
+  --text-title-2: 20px;
+  --text-title-2--line-height: 28px;
+  --text-title-2--font-weight: 600;
+  --text-title-3: 17px;
+  --text-title-3--line-height: 24px;
+  --text-title-3--font-weight: 600;
+  --text-body: 15px;
+  --text-body--line-height: 22px;
+  --text-input: 16px;
+  --text-input--line-height: 24px;
+  --text-small: 13px;
+  --text-small--line-height: 18px;
+  --text-label: 12px;
+  --text-label--line-height: 16px;
+  --text-label--letter-spacing: 0.04em;
+  --text-label--font-weight: 600;
+  --text-stat: 28px;
+  --text-stat--line-height: 32px;
+  --text-stat--font-weight: 700;
+  --text-button: 15px;
+  --text-button--line-height: 20px;
+  --text-button--font-weight: 600;
+  --text-nav: 11px;
+  --text-nav--line-height: 14px;
+  --text-nav--font-weight: 600;
+
+  /* Radius */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 20px;
+}
+
+/* Colours and shadows point at the token variables, so dark mode just works. */
+@theme inline {
+  --color-brand-red: var(--brand-red);
+  --color-brand-red-hover: var(--brand-red-hover);
+  --color-on-brand: var(--on-brand);
+  --color-brand-red-soft: var(--brand-red-soft);
+  --color-brand-red-text: var(--brand-red-text);
+  --color-brand-ink: var(--brand-ink);
+  --color-on-brand-ink: var(--on-brand-ink);
+  --color-brand-grey: var(--brand-grey);
+  --color-surface: var(--surface);
+  --color-surface-raised: var(--surface-raised);
+  --color-surface-sunken: var(--surface-sunken);
+  --color-surface-inverse: var(--surface-inverse);
+  --color-ink: var(--ink);
+  --color-ink-muted: var(--ink-muted);
+  --color-ink-subtle: var(--ink-subtle);
+  --color-ink-inverse: var(--ink-inverse);
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-focus-ring: var(--focus-ring);
+  --color-success: var(--success);
+  --color-success-soft: var(--success-soft);
+  --color-warning: var(--warning);
+  --color-warning-soft: var(--warning-soft);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+  --color-info: var(--info);
+  --color-info-soft: var(--info-soft);
+
+  --shadow-sm: var(--shadow-sm);
+  --shadow-md: var(--shadow-md);
+  --shadow-lg: var(--shadow-lg);
+}
+
+@layer base {
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    @apply bg-surface font-sans text-body text-ink antialiased;
+  }
+  /* Keyboard focus on every interactive element */
+  :where(a, button, input, select, textarea, [tabindex]):focus-visible {
+    outline: 2px solid var(--focus-ring);
+    outline-offset: 2px;
+  }
+}

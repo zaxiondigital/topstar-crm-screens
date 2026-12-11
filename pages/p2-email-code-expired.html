@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- @include head title="Enter Your Code" -->
+</head>
+<!-- P2 Email Code, expired (Figma: P2 Email Code / Mobile 390 / Expired 81:10152; layout from 81:10253, 81:10308, 81:10372) -->
+  <!-- @include auth-flow-start pt="pt-6" headline="Pay your course balance online." sub="No account needed. See your balance and every payment, then pay by card in a few minutes." foot="© 2026 Top Star Driving School · Secure online payments" -->
+      <a href="./p1-student-id-lookup.html" class="ts-btn ts-btn-ghost ts-btn-sm self-start px-0"><!-- @icon chevron-left --> Change Student ID</a>
+      <!-- @include pay-stepper s1="is-done" s2="is-current" active="2" -->
+      <div class="flex flex-col gap-2">
+        <h1 class="text-title-1">Enter Your Code</h1>
+        <p class="text-ink-muted">Enter the 6-digit code we emailed for Student ID <span class="whitespace-nowrap">TS-2026-0412</span>.</p>
+      </div>
+      <div class="flex flex-col gap-2" role="group" aria-labelledby="code-label">
+        <p id="code-label" class="font-semibold">Verification Code</p>
+        <div class="ts-code ts-code-disabled">
+          <input type="text" inputmode="numeric" maxlength="1" autocomplete="one-time-code" name="d1" aria-label="Digit 1" value="" disabled />
+          <input type="text" inputmode="numeric" maxlength="1" name="d2" aria-label="Digit 2" value="" disabled />
+          <input type="text" inputmode="numeric" maxlength="1" name="d3" aria-label="Digit 3" value="" disabled />
+          <input type="text" inputmode="numeric" maxlength="1" name="d4" aria-label="Digit 4" value="" disabled />
+          <input type="text" inputmode="numeric" maxlength="1" name="d5" aria-label="Digit 5" value="" disabled />
+          <input type="text" inputmode="numeric" maxlength="1" name="d6" aria-label="Digit 6" value="" disabled />
+        </div>
+      </div>
+      <div class="ts-notice ts-notice-warning" role="status"><!-- @icon circle-alert --><p>That code has expired. Codes last 10 minutes. Send a new one to continue.</p></div>
+      <a href="./p2-email-code.html" class="ts-btn ts-btn-primary ts-btn-lg">Send a New Code</a>
+<!-- @include auth-flow-end -->
+</html>

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- @include head title="My Tickets" -->
+</head>
+<!-- N7 My Tickets (Figma: N7 Tickets / Mobile 390 / My Tickets 55:5172, Tablet 768 / My Tickets 55:5270).
+     Laptop and desktop have no My Tickets screen: My Tickets is a column on N7 Raise Ticket (33:2662, 33:2841), so that layout shows here. -->
+<!-- @include app-shell-start active="tickets" title="Tickets" main="flex flex-col px-4 pt-4 pb-8 tablet:px-6 laptop:p-8 desktop:p-10" -->
+      <div class="mx-auto flex w-full max-w-[560px] flex-col gap-6 laptop:max-w-none laptop:gap-8">
+        <header class="flex flex-col gap-1">
+          <h1 class="text-title-1 laptop:text-display">Tickets</h1>
+          <p class="text-ink-muted">Ask the office to fix a lesson, change a booking or sort out a problem.</p>
+        </header>
+        <nav class="ts-seg ts-seg-fill w-full laptop:hidden" aria-label="Tickets view">
+          <a href="./n7-raise-ticket.html">New Ticket</a>
+          <a href="./n7-my-tickets.html" aria-current="page">My Tickets (2)</a>
+        </nav>
+
+        <!-- Mobile/tablet: TicketItem list -->
+        <section class="flex flex-col gap-3 laptop:hidden" aria-labelledby="open-title">
+          <h2 id="open-title" class="font-semibold text-ink-muted">Open (1)</h2>
+          <a href="./n7-ticket-detail.html" class="ts-item gap-1 no-underline">
+            <span class="ts-item-top"><span class="ts-item-meta">TK-1042</span><span class="ts-badge ts-badge-warning ts-badge-label"><!-- @icon clock class="size-3.5 shrink-0" --> In Review</span></span>
+            <span class="ts-item-link pt-1"><span class="ts-item-name">Change 30 Oct lesson start time</span><!-- @icon chevron-right --></span>
+            <span class="ts-item-meta">Lesson Correction · Sent Tue, 10 Nov</span>
+            <span class="ts-item-quote">Office, Wed 11 Nov: Checking the booking log. We will reply by Fri, 13 Nov.</span>
+          </a>
+        </section>
+        <section class="flex flex-col gap-3 laptop:hidden" aria-labelledby="closed-title">
+          <h2 id="closed-title" class="font-semibold text-ink-muted">Closed (1)</h2>
+          <a href="./n7-ticket-detail.html" class="ts-item gap-1 no-underline">
+            <span class="ts-item-top"><span class="ts-item-meta">TK-1038</span><span class="ts-badge ts-badge-success ts-badge-label"><!-- @icon check class="size-3.5 shrink-0" --> Resolved</span></span>
+            <span class="ts-item-link pt-1"><span class="ts-item-name">Brake light out on Car 14</span><!-- @icon chevron-right --></span>
+            <span class="ts-item-meta">Vehicle Issue · Resolved Mon, 2 Nov</span>
+            <span class="ts-item-quote">Office, Mon 2 Nov: Fixed at the Brampton garage. Car 14 is back in service.</span>
+          </a>
+        </section>
+        <p class="text-small text-ink-muted laptop:hidden">Closed tickets stay here for 90 days. Changing your weekly hours? Use Availability instead.</p>
+
+        <!-- Laptop/desktop: Raise Ticket layout with the My Tickets column -->
+        <div class="hidden laptop:grid laptop:grid-cols-[minmax(0,1fr)_376px] laptop:items-start laptop:gap-8 desktop:grid-cols-[600px_480px]">
+          <!-- @include n7-new-ticket -->
+          <!-- @include n7-my-tickets-column -->
+        </div>
+      </div>
+<!-- @include app-shell-end active="tickets" -->
+</html>

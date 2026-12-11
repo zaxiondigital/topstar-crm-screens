@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- @include head title="Log Lesson" -->
+</head>
+<!-- N4 Log Lesson (Figma: N4 Log Lesson / Mobile 390 22:825, Tablet 768 24:966, Laptop 1280 24:1118, Desktop 1440 24:1343) -->
+<!-- @include app-shell-start active="log" title="Log Lesson" bar="page" back="./n1-today.html" backlabel="Home" pagetitle="Log Lesson" main="flex flex-col laptop:gap-6 laptop:p-8 desktop:p-10" -->
+      <form class="flex flex-1 flex-col" action="./n4-log-lesson-success.html">
+        <div class="flex-1 px-4 pt-5 pb-8 tablet:px-6 tablet:pt-8 tablet:pb-10 laptop:p-0">
+          <div class="mx-auto flex w-full max-w-[560px] flex-col gap-6 laptop:max-w-none">
+            <div class="flex flex-col gap-1">
+              <h1 class="text-title-1 laptop:text-display"><span class="laptop:hidden">Record Completed Lesson</span><span class="hidden laptop:inline">Log Lesson</span></h1>
+              <p class="text-body text-ink-muted"><span class="hidden laptop:inline">Record a completed in-car lesson. </span>Hours update on the student's profile as soon as you submit.</p>
+            </div>
+
+            <div class="flex flex-col gap-8 laptop:flex-row laptop:items-start">
+              <section class="flex flex-col gap-6 laptop:w-[560px] laptop:flex-none laptop:rounded-lg laptop:border laptop:border-border laptop:bg-surface-raised laptop:p-5 laptop:shadow-sm desktop:w-[600px]" aria-label="Lesson Details">
+                <h2 class="hidden text-title-2 laptop:block">Lesson Details</h2>
+                <div class="flex flex-col gap-6">
+                  <div class="flex flex-col gap-3">
+                    <div class="ts-field">
+                      <label class="ts-field-label" for="student">Student</label>
+                      <button type="button" class="ts-select" id="student" aria-haspopup="listbox"><!-- @icon users --><span>Jordan Patel · TS-2026-0412</span><!-- @icon chevron-down --></button>
+                    </div>
+                    <div class="ts-progress laptop:hidden">
+                      <div class="ts-progress-head"><strong class="text-body">In-car hours</strong><span>6.0 / 10.0 hrs</span></div>
+                      <div class="ts-progress-track"><div class="ts-progress-fill" style="width: 60%"></div></div>
+                    </div>
+                  </div>
+
+                  <!-- Date, Start Time, End Time (30-minute steps). Duration is worked out from the times (src/scripts/main.js). -->
+                  <div class="grid grid-cols-2 gap-3" data-lesson-times>
+                    <div class="ts-field col-span-2 min-w-0">
+                      <label class="ts-field-label" for="date">Date</label>
+                      <button type="button" class="ts-select" id="date" aria-haspopup="dialog"><!-- @icon calendar-days --><span>Thu, 12 Nov 2026</span><!-- @icon chevron-down --></button>
+                    </div>
+                    <div class="ts-field min-w-0">
+                      <label class="ts-field-label" for="start">Start Time</label>
+                      <div class="relative">
+                        <!-- @icon clock class="pointer-events-none absolute top-3 left-3 size-5 text-ink-muted" -->
+                        <select class="ts-select appearance-none pr-10 pl-10" id="start" name="start" data-time="start"><option value="420">7:00 AM</option><option value="450">7:30 AM</option><option value="480">8:00 AM</option><option value="510">8:30 AM</option><option value="540">9:00 AM</option><option value="570">9:30 AM</option><option value="600">10:00 AM</option><option value="630">10:30 AM</option><option value="660">11:00 AM</option><option value="690" selected>11:30 AM</option><option value="720">12:00 PM</option><option value="750">12:30 PM</option><option value="780">1:00 PM</option><option value="810">1:30 PM</option><option value="840">2:00 PM</option><option value="870">2:30 PM</option><option value="900">3:00 PM</option><option value="930">3:30 PM</option><option value="960">4:00 PM</option><option value="990">4:30 PM</option><option value="1020">5:00 PM</option><option value="1050">5:30 PM</option><option value="1080">6:00 PM</option><option value="1110">6:30 PM</option><option value="1140">7:00 PM</option><option value="1170">7:30 PM</option><option value="1200">8:00 PM</option><option value="1230">8:30 PM</option><option value="1260">9:00 PM</option></select>
+                        <!-- @icon chevron-down class="pointer-events-none absolute top-3 right-3 size-5 text-ink-muted" -->
+                      </div>
+                    </div>
+                    <div class="ts-field min-w-0">
+                      <label class="ts-field-label" for="end">End Time</label>
+                      <div class="relative">
+                        <!-- @icon clock class="pointer-events-none absolute top-3 left-3 size-5 text-ink-muted" -->
+                        <select class="ts-select appearance-none pr-10 pl-10" id="end" name="end" data-time="end"><option value="420">7:00 AM</option><option value="450">7:30 AM</option><option value="480">8:00 AM</option><option value="510">8:30 AM</option><option value="540">9:00 AM</option><option value="570">9:30 AM</option><option value="600">10:00 AM</option><option value="630">10:30 AM</option><option value="660">11:00 AM</option><option value="690">11:30 AM</option><option value="720">12:00 PM</option><option value="750">12:30 PM</option><option value="780" selected>1:00 PM</option><option value="810">1:30 PM</option><option value="840">2:00 PM</option><option value="870">2:30 PM</option><option value="900">3:00 PM</option><option value="930">3:30 PM</option><option value="960">4:00 PM</option><option value="990">4:30 PM</option><option value="1020">5:00 PM</option><option value="1050">5:30 PM</option><option value="1080">6:00 PM</option><option value="1110">6:30 PM</option><option value="1140">7:00 PM</option><option value="1170">7:30 PM</option><option value="1200">8:00 PM</option><option value="1230">8:30 PM</option><option value="1260">9:00 PM</option></select>
+                        <!-- @icon chevron-down class="pointer-events-none absolute top-3 right-3 size-5 text-ink-muted" -->
+                      </div>
+                    </div>
+                    <p class="col-span-2 text-small text-ink-muted" aria-live="polite">Duration: <strong class="font-semibold text-ink" data-duration>1.5 hrs</strong> · worked out from the start and end time</p>
+                  </div>
+
+                  <fieldset class="flex flex-col gap-2">
+                    <legend class="contents"><span class="flex flex-col gap-1"><span class="text-body font-semibold">Skills Covered</span><span class="text-small text-ink-muted">Choose all that apply</span></span></legend>
+                    <div class="ts-chips">
+                      <button type="button" class="ts-chip" role="checkbox" aria-checked="true"><!-- @icon check --> City Turns</button>
+                      <button type="button" class="ts-chip" role="checkbox" aria-checked="true"><!-- @icon check --> Lane Changes</button>
+                      <button type="button" class="ts-chip" role="checkbox" aria-checked="false"><!-- @icon check --> Highway / 400</button>
+                      <button type="button" class="ts-chip" role="checkbox" aria-checked="false"><!-- @icon check --> Parallel Parking</button>
+                      <button type="button" class="ts-chip" role="checkbox" aria-checked="false"><!-- @icon check --> Road Test Prep</button>
+                    </div>
+                  </fieldset>
+
+                  <div class="ts-field">
+                    <label class="ts-field-label" for="notes">Lesson Notes (Optional)</label>
+                    <textarea class="ts-textarea" id="notes" name="notes">Practiced left turns at busy intersections and mirror checks before lane changes.</textarea>
+                    <p class="ts-field-help">The student sees these notes on their profile.</p>
+                  </div>
+
+                  <div class="ts-notice ts-notice-info laptop:hidden"><!-- @icon circle-alert --><p>You can edit this lesson for 24 hours after you submit it. After that, raise a ticket.</p></div>
+                </div>
+                <div class="hidden gap-3 laptop:flex">
+                  <button type="submit" class="ts-btn ts-btn-primary ts-btn-lg w-auto"><span>Submit Lesson (<span data-duration>1.5 hrs</span>)</span></button>
+                  <a href="./n1-today.html" class="ts-btn ts-btn-ghost ts-btn-lg w-auto">Cancel</a>
+                </div>
+              </section>
+
+              <aside class="hidden flex-col gap-4 laptop:flex laptop:w-80 laptop:flex-none desktop:w-[360px]" aria-label="Student summary">
+                <div class="ts-card flex flex-col gap-4 p-5">
+                  <div class="flex items-center gap-3">
+                    <span class="ts-avatar" aria-hidden="true">JP</span>
+                    <div class="flex min-w-0 flex-1 flex-col"><p class="text-title-3">Jordan Patel</p><p class="text-small text-ink-muted">TS-2026-0412 · Lesson 5 of 10</p></div>
+                  </div>
+                  <div class="ts-progress">
+                    <div class="ts-progress-head"><strong class="text-body">In-car hours</strong><span>6.0 / 10.0 hrs</span></div>
+                    <div class="ts-progress-track"><div class="ts-progress-fill" style="width: 60%"></div></div>
+                  </div>
+                  <p class="text-body font-semibold">After this lesson: <span data-hours-after="6.0">7.5</span> of 10.0 hrs</p>
+                  <div class="flex flex-col gap-1">
+                    <p class="text-label text-ink-muted uppercase">Last Lesson · Thu, 5 Nov</p>
+                    <p class="text-small">Good mirror checks. Next time: left turns at busy intersections.</p>
+                  </div>
+                </div>
+                <div class="ts-notice ts-notice-info"><!-- @icon circle-alert --><p>You can edit this lesson for 24 hours after you submit it. After that, raise a ticket.</p></div>
+              </aside>
+            </div>
+          </div>
+        </div>
+
+        <div class="ts-actionbar sticky bottom-16 z-10 tablet:px-26 laptop:hidden">
+          <p>Jordan will have <span data-hours-after="6.0">7.5</span> of 10.0 hrs after this lesson</p>
+          <button type="submit" class="ts-btn ts-btn-primary ts-btn-lg"><span>Submit Lesson (<span data-duration>1.5 hrs</span>)</span></button>
+        </div>
+      </form>
+<!-- @include app-shell-end active="log" -->
+</html>

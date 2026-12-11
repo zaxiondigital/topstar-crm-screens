@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- @include head title="TK-1042" -->
+</head>
+<!-- N7 Ticket Detail (Figma: N7 Tickets / Mobile 390 / Ticket Detail 59:6282, Tablet 768 59:6401, Laptop 1280 59:6519, Desktop 1440 59:6671) -->
+<!-- @include app-shell-start active="tickets" title="Ticket TK-1042" bar="page" back="./n7-my-tickets.html" backlabel="My Tickets" pagetitle="TK-1042" main="flex flex-col gap-6 px-4 pt-4 pb-8 tablet:p-6 laptop:p-8 desktop:p-10" -->
+      <div class="mx-auto grid w-full max-w-[560px] gap-6 laptop:mx-0 laptop:max-w-[1100px] laptop:grid-cols-[minmax(0,1fr)_356px] laptop:items-start desktop:grid-cols-[minmax(0,1fr)_380px]">
+        <section class="ts-card flex flex-col gap-4 laptop:p-5" aria-labelledby="subject">
+          <div class="ts-item-top"><p class="ts-item-meta">TK-1042 · Lesson Correction</p><span class="ts-badge ts-badge-warning ts-badge-label"><!-- @icon clock class="size-3.5 shrink-0" --> In Review</span></div>
+          <div class="flex flex-col gap-1">
+            <h1 id="subject" class="text-title-2">Change 30 Oct lesson start time</h1>
+            <p class="text-small text-ink-muted">Sent Tue, 10 Nov · To the Brampton office</p>
+          </div>
+          <ol class="ts-steps" aria-label="Ticket status">
+            <li class="is-done gap-1"><span class="ts-steps-dot mb-0"><!-- @icon check --></span><strong>Sent</strong><span>Tue, 10 Nov</span></li>
+            <li class="is-current gap-1" aria-current="step"><span class="ts-steps-dot mb-0"></span><strong>In Review</strong><span>Wed, 11 Nov</span></li>
+            <li class="is-todo gap-1"><span class="ts-steps-dot mb-0"></span><strong>Resolved</strong><span>Reply by Fri, 13 Nov</span></li>
+          </ol>
+          <div class="ts-lessonref flex-col items-stretch gap-1 p-4 laptop:hidden">
+            <p class="text-small text-ink-muted">LESSON IN THIS TICKET</p>
+            <div class="ts-lessonref-top"><strong class="font-semibold">Ethan Brooks</strong><span class="ts-badge ts-badge-label"><!-- @icon lock class="size-3.5 shrink-0" --> Locked</span></div>
+            <p class="text-small text-ink-muted">Fri, 30 Oct · 10:00 AM – 11:30 AM · 1.5 hrs · <span class="whitespace-nowrap">TS-2026-0455</span></p>
+          </div>
+        </section>
+
+        <div class="flex flex-col gap-6 laptop:col-start-1 laptop:gap-3 laptop:rounded-lg laptop:border laptop:border-border laptop:bg-surface-raised laptop:p-5 laptop:shadow-sm">
+          <section class="flex flex-col gap-3" aria-labelledby="conversation">
+            <h2 id="conversation" class="text-title-3">Conversation</h2>
+            <div class="ts-thread">
+              <article class="ts-msg">
+                <span class="ts-avatar" aria-hidden="true"><img src="../images/avatar-instructor.svg" alt="" width="64" height="64" class="size-full rounded-full" /></span>
+                <div class="ts-msg-body"><p class="ts-msg-head"><strong>You</strong><time>Tue, 10 Nov, 4:12 PM</time></p><p>Ethan was 30 minutes late for pickup, so the lesson ran 10:30 AM – 12:00 PM, not 10:00 – 11:30. Please change the start and end times. Hours stay at 1.5.</p></div>
+              </article>
+              <article class="ts-msg ts-msg-office">
+                <span class="ts-avatar" aria-hidden="true">BO</span>
+                <div class="ts-msg-body"><p class="ts-msg-head"><strong>Brampton Office</strong><time>Wed, 11 Nov, 9:05 AM</time></p><p>Thanks, Mike. We are checking the booking log and Ethan’s pickup record, and will reply by Fri, 13 Nov.</p></div>
+              </article>
+            </div>
+          </section>
+          <form class="flex flex-col gap-3 laptop:pt-2" action="./n7-ticket-detail.html">
+            <div class="ts-field">
+              <label class="ts-field-label" for="reply">Add a Reply</label>
+              <textarea class="ts-textarea" id="reply" name="reply" rows="3" placeholder="Add more detail or answer the office" aria-describedby="reply-help"></textarea>
+              <p class="ts-field-help" id="reply-help">The office gets an email. You can reply until the ticket is resolved.</p>
+            </div>
+            <div class="flex laptop:justify-end">
+              <button type="submit" class="ts-btn ts-btn-primary ts-btn-lg laptop:w-auto">Send Reply</button>
+            </div>
+          </form>
+        </div>
+
+        <div class="flex flex-col gap-6 laptop:col-start-2 laptop:row-span-2 laptop:row-start-1">
+          <section class="ts-card hidden flex-col gap-4 p-5 laptop:flex" aria-labelledby="details">
+            <h2 id="details" class="text-title-3">Details</h2>
+            <dl class="flex flex-col gap-4">
+              <div class="ts-info"><dt>Category</dt><dd>Lesson Correction</dd></div>
+              <div class="ts-info"><dt>Sent to</dt><dd>Brampton office</dd></div>
+              <div class="ts-info"><dt>Office replies by</dt><dd>Fri, 13 Nov</dd></div>
+              <div class="ts-info"><dt>Updates</dt><dd>By email to m***@topstardriving.com</dd></div>
+            </dl>
+            <div class="ts-lessonref flex-col items-stretch gap-1 p-4">
+              <p class="text-small text-ink-muted">LESSON IN THIS TICKET</p>
+              <div class="ts-lessonref-top"><strong class="font-semibold">Ethan Brooks</strong><span class="ts-badge ts-badge-label"><!-- @icon lock class="size-3.5 shrink-0" --> Locked</span></div>
+              <p class="text-small text-ink-muted">Fri, 30 Oct · 10:00 AM – 11:30 AM · 1.5 hrs · <span class="whitespace-nowrap">TS-2026-0455</span></p>
+            </div>
+          </section>
+          <p class="text-small text-ink-muted">Solved another way? Tell the office in a reply and they will close the ticket.</p>
+        </div>
+      </div>
+<!-- @include app-shell-end active="tickets" -->
+</html>

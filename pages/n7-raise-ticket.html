@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- @include head title="Raise Ticket" -->
+</head>
+<!-- N7 Raise Ticket (Figma: N7 Raise Ticket / Mobile 390 33:2412, Tablet 768 33:2552, Laptop 1280 33:2662, Desktop 1440 33:2841) -->
+<!-- @include app-shell-start active="tickets" title="Tickets" main="flex flex-col px-4 pt-5 tablet:px-6 laptop:p-8 desktop:p-10" -->
+      <div class="mx-auto flex w-full max-w-[560px] flex-col gap-6 pb-8 laptop:max-w-none laptop:gap-8 laptop:pb-0">
+        <header class="flex flex-col gap-1">
+          <h1 class="text-title-1 laptop:text-display">Tickets</h1>
+          <p class="text-ink-muted">Ask the office to fix a lesson, change a booking or sort out a problem.</p>
+        </header>
+        <nav class="ts-seg ts-seg-fill w-full laptop:hidden" aria-label="Tickets view">
+          <a href="./n7-raise-ticket.html" aria-current="page">New Ticket</a>
+          <a href="./n7-my-tickets.html">My Tickets (2)</a>
+        </nav>
+        <div class="flex flex-col laptop:grid laptop:grid-cols-[minmax(0,1fr)_376px] laptop:items-start laptop:gap-8 desktop:grid-cols-[600px_480px]">
+          <!-- @include n7-new-ticket -->
+          <!-- @include n7-my-tickets-column -->
+        </div>
+      </div>
+      <div class="ts-actionbar sticky bottom-16 -mx-4 mt-auto tablet:-mx-6 laptop:hidden">
+        <button type="submit" form="new-ticket" class="ts-btn ts-btn-primary ts-btn-lg mx-auto max-w-[560px]">Send Ticket</button>
+      </div>
+<!-- @include app-shell-end active="tickets" -->
+</html>

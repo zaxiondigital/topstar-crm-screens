@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- @include head title="Mark In-Car Training Complete" -->
+</head>
+<!-- N3 Student Card, Mark Complete state (Figma: N3 Student Card / Mobile 390 / Mark Complete 43:4438, Laptop 1280 / Mark Complete 43:4473).
+     Bottom sheet below laptop, centred dialog on laptop+, over the student card. -->
+<!-- @include app-shell-start active="students" title="Student Card" bar="page" back="./n2-my-students.html" backlabel="Students" pagetitle="Student Card" main="flex flex-col laptop:gap-6 laptop:p-8 desktop:p-10" -->
+<!-- @include n3-card -->
+      <div class="ts-scrim" aria-hidden="true"></div>
+      <form class="ts-sheet" role="dialog" aria-modal="true" aria-labelledby="complete-title" action="./n3-student-card.html">
+        <span class="ts-sheet-grab" aria-hidden="true"></span>
+        <h2 id="complete-title" class="text-title-2">Mark In-Car Training Complete?</h2>
+        <p class="text-body text-ink-muted">Jordan Patel · TS-2026-0412</p>
+        <div class="ts-progress">
+          <div class="ts-progress-head"><strong class="text-body">In-car hours logged</strong><span>7.5 / 10.0 hrs</span></div>
+          <div class="ts-progress-track"><div class="ts-progress-fill" style="width: 75%"></div></div>
+        </div>
+        <div class="ts-notice ts-notice-warning"><!-- @icon circle-alert --><p>Jordan still has 2.5 hours left. Only mark this complete if the training is truly finished.</p></div>
+        <div class="ts-field">
+          <label class="ts-field-label" for="reason">Reason</label>
+          <textarea class="ts-textarea" id="reason" name="reason" placeholder="Why is it complete before 10 hours?"></textarea>
+          <p class="ts-field-help">Needed when hours are below 10.0. The office sees this.</p>
+        </div>
+        <p class="text-small text-ink-muted">Your name and today’s date (Thu, 12 Nov 2026) are saved with this change. Only the office can undo it.</p>
+        <div class="flex flex-col gap-2 laptop:flex-row-reverse laptop:gap-3">
+          <button type="submit" class="ts-btn ts-btn-primary ts-btn-lg laptop:w-auto">Mark Complete</button>
+          <a href="./n3-student-card.html" class="ts-btn ts-btn-ghost ts-btn-lg laptop:w-auto">Cancel</a>
+        </div>
+      </form>
+<!-- @include app-shell-end active="students" -->
+</html>

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- @include head title="Enter Your Code" -->
+</head>
+<!-- P2 Email Code, wrong (Figma: P2 Email Code / Mobile 390 / Wrong Code 81:10097; layout from 81:10253, 81:10308, 81:10372) -->
+  <!-- @include auth-flow-start pt="pt-6" headline="Pay your course balance online." sub="No account needed. See your balance and every payment, then pay by card in a few minutes." foot="© 2026 Top Star Driving School · Secure online payments" -->
+      <a href="./p1-student-id-lookup.html" class="ts-btn ts-btn-ghost ts-btn-sm self-start px-0"><!-- @icon chevron-left --> Change Student ID</a>
+      <!-- @include pay-stepper s1="is-done" s2="is-current" active="2" -->
+      <div class="flex flex-col gap-2">
+        <h1 class="text-title-1">Enter Your Code</h1>
+        <p class="text-ink-muted">Enter the 6-digit code we emailed for Student ID <span class="whitespace-nowrap">TS-2026-0412</span>.</p>
+      </div>
+      <form class="contents" action="./p3-payment-summary.html">
+        <div class="flex flex-col gap-2" role="group" aria-labelledby="code-label">
+          <p id="code-label" class="font-semibold">Verification Code</p>
+          <div class="ts-code ts-code-error">
+            <input type="text" inputmode="numeric" maxlength="1" autocomplete="one-time-code" name="d1" aria-label="Digit 1" value="4" aria-invalid="true" aria-describedby="code-msg" />
+            <input type="text" inputmode="numeric" maxlength="1" name="d2" aria-label="Digit 2" value="8" aria-invalid="true" aria-describedby="code-msg" />
+            <input type="text" inputmode="numeric" maxlength="1" name="d3" aria-label="Digit 3" value="2" aria-invalid="true" aria-describedby="code-msg" />
+            <input type="text" inputmode="numeric" maxlength="1" name="d4" aria-label="Digit 4" value="1" aria-invalid="true" aria-describedby="code-msg" />
+            <input type="text" inputmode="numeric" maxlength="1" name="d5" aria-label="Digit 5" value="3" aria-invalid="true" aria-describedby="code-msg" />
+            <input type="text" inputmode="numeric" maxlength="1" name="d6" aria-label="Digit 6" value="9" aria-invalid="true" aria-describedby="code-msg" />
+          </div>
+          <p class="ts-code-msg ts-code-msg-error" id="code-msg"><!-- @icon circle-alert class="size-4 shrink-0" --> That code is incorrect. 2 tries left.</p>
+        </div>
+        <button type="submit" class="ts-btn ts-btn-primary ts-btn-lg">Verify and View Balance</button>
+      </form>
+      <div class="flex flex-col items-start gap-1">
+        <p class="text-small text-ink-muted">Didn’t get it? Check your spam folder.</p>
+        <a href="./p2-email-code.html" class="ts-btn ts-btn-ghost ts-btn-sm self-start px-0">Resend Code</a>
+      </div>
+<!-- @include auth-flow-end -->
+</html>

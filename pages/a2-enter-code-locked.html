@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- @include head title="Enter Your Code" -->
+</head>
+<!-- A2 Enter Code, locked (Figma: A2 Enter Code / Mobile 390 / Locked 46:4692; layout from 46:4730, 46:4771, 46:4821) -->
+  <!-- @include auth-flow-start foot="© 2026 Top Star Driving School · Secure CRM access" pt="pt-6" headline="One more step to keep your account safe." sub="Every instructor and staff sign-in is confirmed with a code sent to your email." -->
+      <a href="./a1-sign-in.html" class="ts-btn ts-btn-ghost ts-btn-sm self-start px-0"><!-- @icon chevron-left --> Sign In</a>
+      <div class="flex flex-col gap-2">
+        <h1 class="text-title-1">Enter Your Code</h1>
+        <p class="text-ink-muted">We emailed a 6-digit code to m***@topstardriving.com.</p>
+      </div>
+      <div class="flex flex-col gap-2" role="group" aria-labelledby="code-label">
+        <p id="code-label" class="font-semibold">Verification Code</p>
+        <div class="ts-code ts-code-disabled">
+          <input type="text" inputmode="numeric" maxlength="1" autocomplete="one-time-code" name="d1" aria-label="Digit 1" value="" disabled />
+          <input type="text" inputmode="numeric" maxlength="1" name="d2" aria-label="Digit 2" value="" disabled />
+          <input type="text" inputmode="numeric" maxlength="1" name="d3" aria-label="Digit 3" value="" disabled />
+          <input type="text" inputmode="numeric" maxlength="1" name="d4" aria-label="Digit 4" value="" disabled />
+          <input type="text" inputmode="numeric" maxlength="1" name="d5" aria-label="Digit 5" value="" disabled />
+          <input type="text" inputmode="numeric" maxlength="1" name="d6" aria-label="Digit 6" value="" disabled />
+        </div>
+      </div>
+      <div class="ts-notice ts-notice-danger" role="alert">
+        <!-- @icon circle-alert -->
+        <div class="flex min-w-0 flex-1 flex-col gap-1">
+          <p class="text-body font-semibold">Sign-in is locked for 15 minutes</p>
+          <p>Too many wrong codes. Try again after 11:00 AM, or ask the office to unlock your account.</p>
+        </div>
+      </div>
+      <a href="./a1-sign-in.html" class="ts-btn ts-btn-lg">Back to Sign In</a>
+<!-- @include auth-flow-end -->
+</html>

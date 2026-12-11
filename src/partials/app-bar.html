@@ -1,0 +1,13 @@
+<!-- AppBar (Figma 11:1095): mobile and tablet only -->
+<header class="ts-appbar laptop:hidden">
+  <img src="../images/logo-star.svg" alt="Top Star Driving School" width="32" height="32" class="size-8 shrink-0" />
+  <div class="relative">
+    <button type="button" class="ts-branch" aria-haspopup="listbox" aria-expanded="false" aria-label="Branch: Brampton" data-branch-button><!-- @icon map-pin --> <span data-branch-name>Brampton</span> <!-- @icon chevron-down --></button>
+    <ul class="absolute top-full left-0 z-30 mt-2 flex min-w-48 flex-col rounded-md border border-border bg-surface-raised p-1 text-body text-ink shadow-lg" role="listbox" aria-label="Branch" hidden>
+      <li class="flex h-11 cursor-pointer items-center gap-2 rounded-sm px-3 font-semibold hover:bg-surface-sunken aria-selected:bg-brand-red-soft aria-selected:text-brand-red-text" role="option" aria-selected="true" data-branch-option="Brampton">Brampton</li>
+      <li class="flex h-11 cursor-pointer items-center gap-2 rounded-sm px-3 font-semibold hover:bg-surface-sunken aria-selected:bg-brand-red-soft aria-selected:text-brand-red-text" role="option" aria-selected="false" data-branch-option="Mississauga">Mississauga</li>
+    </ul>
+  </div>
+  <span class="flex-1"></span>
+  <a href="./a6-my-profile.html" class="ts-avatar" aria-label="My Profile (Mike Thompson)"><img src="../images/avatar-instructor.svg" alt="" width="64" height="64" class="size-full rounded-full" /></a>
+</header>

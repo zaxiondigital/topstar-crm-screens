@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- @include head title="Add Time Off" -->
+</head>
+<!-- N8 My Availability / Add Time Off (Figma: N8 My Availability / Mobile 390 / Add Time Off 36:3540).
+     Designed at Mobile 390 only: bottom sheet over N8. Tablet and up show the same sheet as a centred dialog over the N8 layout. -->
+<!-- @include app-shell-start active="availability" title="My Availability" bar="page" back="./n1-today.html" backlabel="Home" pagetitle="Availability" laptopback="none" navactive="today" main="flex flex-col px-4 pt-5 pb-8 tablet:px-6 tablet:pt-6 tablet:pb-10 laptop:p-8 desktop:p-10" -->
+      <!-- @include n8-availability-content -->
+
+      <div class="fixed inset-0 z-30 bg-surface-inverse/50" aria-hidden="true"></div>
+      <section class="fixed inset-x-0 bottom-0 z-40 flex max-h-dvh flex-col gap-5 overflow-y-auto rounded-t-xl bg-surface-raised px-4 pt-3 pb-8 shadow-lg tablet:inset-x-auto tablet:top-1/2 tablet:bottom-auto tablet:left-1/2 tablet:w-[480px] tablet:-translate-x-1/2 tablet:-translate-y-1/2 tablet:rounded-xl tablet:p-6" role="dialog" aria-modal="true" aria-labelledby="sheet-title">
+        <span class="mx-auto h-1 w-10 shrink-0 rounded-[2px] bg-border-strong tablet:hidden" aria-hidden="true"></span>
+        <h2 id="sheet-title" class="text-title-2">Add Time Off</h2>
+        <form class="flex flex-col gap-5" action="./n8-my-availability.html">
+          <div class="ts-seg ts-seg-fill w-full" role="group" aria-label="Time off length">
+            <button type="button" aria-pressed="false">One Day</button>
+            <button type="button" aria-pressed="true">Date Range</button>
+          </div>
+          <div class="flex gap-3">
+            <div class="ts-field min-w-0 flex-1">
+              <label class="ts-field-label" for="from">From</label>
+              <button type="button" id="from" class="ts-select" aria-haspopup="dialog"><!-- @icon calendar-days --><span>Thu, 24 Dec</span><!-- @icon chevron-down --></button>
+            </div>
+            <div class="ts-field min-w-0 flex-1">
+              <label class="ts-field-label" for="to">To</label>
+              <button type="button" id="to" class="ts-select" aria-haspopup="dialog"><!-- @icon calendar-days --><span>Fri, 1 Jan</span><!-- @icon chevron-down --></button>
+            </div>
+          </div>
+          <div class="ts-field">
+            <label class="ts-field-label" for="reason">Reason (Optional)</label>
+            <input class="ts-input" id="reason" name="reason" type="text" value="Holidays" aria-describedby="reason-help" />
+            <p class="ts-field-help" id="reason-help">Only the office sees this.</p>
+          </div>
+          <p class="ts-notice ts-notice-warning"><!-- @icon circle-alert --> 2 lessons are booked in these dates. The office will rebook them and tell the students.</p>
+          <div class="flex flex-col gap-2">
+            <button type="submit" class="ts-btn ts-btn-primary ts-btn-lg">Add Time Off</button>
+            <a href="./n8-my-availability.html" class="ts-btn ts-btn-ghost ts-btn-lg">Cancel</a>
+          </div>
+        </form>
+      </section>
+<!-- @include app-shell-end active="availability" navactive="today" -->
+</html>

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- @include head title="Payment Cancelled" -->
+</head>
+<!-- P5 Payment Not Completed, cancelled (Figma: P5 Payment Not Completed / Mobile 390 / Cancelled 86:11151; layout from 86:11255, 86:11359, 86:11463) -->
+<body class="bg-surface">
+<!-- @include pay-header hide="hidden" -->
+<main class="flex flex-col items-center px-4 pt-6 pb-8 tablet:px-6 tablet:pt-12 tablet:pb-16">
+  <div class="flex w-full flex-col gap-6 tablet:w-[480px]">
+    <div class="flex justify-center"><div class="w-[358px] max-w-full"><!-- @include pay-stepper s1="is-done" s2="is-done" s3="is-current" active="3" --></div></div>
+    <div class="flex flex-col items-center gap-3 text-center">
+      <span class="ts-status-icon ts-status-icon-warning"><!-- @icon circle-alert --></span>
+      <h1 class="text-title-1 tracking-normal laptop:text-display laptop:tracking-normal">Payment Cancelled</h1>
+      <p class="text-ink-muted">You left the secure card page before paying.</p>
+    </div>
+    <section class="ts-card flex flex-col gap-3 p-5" aria-label="Payment attempt">
+      <dl class="flex flex-col gap-3">
+        <div class="ts-info"><dt>Attempt reference</dt><dd>ATT-2026-9921</dd></div>
+        <div class="ts-info"><dt>Student ID</dt><dd>TS-2026-0412</dd></div>
+        <div class="ts-info"><dt>Amount attempted</dt><dd>$200.00 CAD</dd></div>
+        <div class="ts-info"><dt>Result</dt><dd>Cancelled by you</dd></div>
+      </dl>
+      <hr class="border-border" />
+      <div class="flex items-center justify-between gap-3">
+        <p class="font-semibold">Remaining balance</p>
+        <p class="text-title-3 font-bold ts-num">$389.87</p>
+      </div>
+    </section>
+    <div class="ts-notice ts-notice-info" role="status"><!-- @icon circle-alert --><p>No payment was recorded and your card was not charged. Your balance is still $389.87 CAD.</p></div>
+    <div class="flex flex-col gap-3">
+      <a href="./p3-payment-summary.html" class="ts-btn ts-btn-primary ts-btn-lg">Try Payment Again</a>
+      <a href="./p1-student-id-lookup.html" class="ts-btn ts-btn-lg">Exit Payment Page</a>
+    </div>
+    <p class="text-center text-small text-ink-muted">Still having trouble? Email info@topstardriving.com with your attempt reference.</p>
+  </div>
+</main>
+</body>
+</html>

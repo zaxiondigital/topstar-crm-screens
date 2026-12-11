@@ -1,0 +1,51 @@
+<!--
+  Instructor app frame (N1–N8, A6). Opens body and main; close with the app-shell-end include.
+
+  Usage (in a page, inside HTML comments as usual):
+    @include app-shell-start active="today" title="Today" main="flex flex-col gap-6 px-4 pt-4 pb-8"
+    ... page content ...
+    @include app-shell-end active="today"
+
+  Parameters
+    active     Highlighted nav item in Sidebar and BottomNav:
+               today | students | log | hours | tickets | availability | profile
+    title      Page name. Labels the main landmark.
+    main       Optional classes for main (padding and gap of the page content).
+    bar        Optional. Leave out (or "app") for the AppBar on mobile/tablet.
+               "page" = PageBar (back + centred title) below the AppBar on mobile/tablet, plus the
+               ghost back button (chevron-left + backlabel) as the first item of main on laptop+.
+    back       bar="page" only: href of the back link, e.g. "./n2-my-students.html".
+    backlabel  bar="page" only: back link text, e.g. "Students".
+    nav        Optional. "none" hides the BottomNav on mobile/tablet (A6 My Profile in Figma).
+    navactive  Optional. BottomNav item to highlight when it differs from the sidebar
+               (N8 highlights Today). Pass it to app-shell-end as well.
+    laptopback Optional. "none" hides the laptop back button (N5, N8, A6 in Figma).
+    pagetitle  bar="page" only: PageBar title, e.g. "Student Card" (a p, not an h1: the page keeps its own h1).
+
+  Layout: mobile/tablet = AppBar or PageBar, main, sticky BottomNav.
+          laptop+ (1024 and up) = sticky Sidebar (248) + main; bars and BottomNav hidden.
+  Styles for the bar switch: src/styles/components.css (.app-shell).
+-->
+<body class="bg-surface">
+<div class="app-shell min-h-dvh laptop:flex" data-bar="{{bar}}" data-nav="{{nav}}" data-laptopback="{{laptopback}}">
+  <!-- @include sidebar active="{{active}}" -->
+  <div class="flex min-h-dvh min-w-0 flex-1 flex-col">
+    <!-- @include app-bar -->
+    <!-- TopBar, laptop and desktop: branch switcher + instructor avatar, top right on every page -->
+    <header class="sticky top-0 z-20 hidden h-16 shrink-0 items-center justify-end gap-3 border-b border-border bg-surface-raised px-8 laptop:flex desktop:px-10">
+      <div class="relative">
+      <button type="button" class="ts-branch" aria-haspopup="listbox" aria-expanded="false" aria-label="Branch: Brampton" data-branch-button><!-- @icon map-pin --> <span data-branch-name>Brampton</span> <!-- @icon chevron-down --></button>
+      <ul class="absolute top-full right-0 z-30 mt-2 flex min-w-48 flex-col rounded-md border border-border bg-surface-raised p-1 text-body text-ink shadow-lg" role="listbox" aria-label="Branch" hidden>
+        <li class="flex h-11 cursor-pointer items-center gap-2 rounded-sm px-3 font-semibold hover:bg-surface-sunken aria-selected:bg-brand-red-soft aria-selected:text-brand-red-text" role="option" aria-selected="true" data-branch-option="Brampton">Brampton</li>
+        <li class="flex h-11 cursor-pointer items-center gap-2 rounded-sm px-3 font-semibold hover:bg-surface-sunken aria-selected:bg-brand-red-soft aria-selected:text-brand-red-text" role="option" aria-selected="false" data-branch-option="Mississauga">Mississauga</li>
+      </ul>
+      </div>
+      <a href="./a6-my-profile.html" class="ts-avatar" aria-label="My Profile (Mike Thompson)"><img src="../images/avatar-instructor.svg" alt="" width="64" height="64" class="size-full rounded-full" /></a>
+    </header>
+    <header class="ts-pagebar app-pagebar laptop:hidden">
+      <a href="{{back}}"><!-- @icon chevron-left class="size-6 shrink-0" --> {{backlabel}}</a>
+      <p class="ts-pagebar-title">{{pagetitle}}</p>
+      <span class="ts-pagebar-balance" aria-hidden="true"></span>
+    </header>
+    <main class="flex-1 {{main}}" aria-label="{{title}}">
+      <a href="{{back}}" class="ts-btn ts-btn-ghost ts-btn-sm app-back"><!-- @icon chevron-left --> {{backlabel}}</a>

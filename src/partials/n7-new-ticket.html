@@ -1,0 +1,35 @@
+<!-- N7 New Ticket form (Figma N7 Raise Ticket). Card on laptop+, plain form on mobile/tablet. Params: cls = extra classes on the section. -->
+<section class="flex flex-col gap-6 laptop:rounded-lg laptop:border laptop:border-border laptop:bg-surface-raised laptop:p-5 laptop:shadow-sm {{cls}}" aria-labelledby="new-ticket-title">
+  <h2 id="new-ticket-title" class="sr-only text-title-2 laptop:not-sr-only">New Ticket</h2>
+  <form id="new-ticket" class="flex flex-col gap-6" action="./n7-my-tickets.html">
+    <div class="ts-field">
+      <label class="ts-field-label" for="category">Category</label>
+      <button type="button" id="category" class="ts-select" aria-haspopup="listbox" aria-describedby="category-help"><span>Lesson Correction</span><!-- @icon chevron-down --></button>
+      <p class="ts-field-help" id="category-help">For lessons locked more than 24 hours ago</p>
+    </div>
+    <div class="ts-field">
+      <p class="ts-field-label" id="lesson-label">Lesson</p>
+      <div class="ts-lessonref py-3 pr-3 pl-4" role="group" aria-labelledby="lesson-label">
+        <div class="ts-lessonref-body gap-1">
+          <div class="ts-lessonref-top justify-start"><strong class="font-semibold">Jordan Patel</strong><span class="ts-badge ts-badge-label"><!-- @icon lock class="size-3.5 shrink-0" --> Locked</span></div>
+          <small>Thu, 5 Nov · 2:00 PM – 3:30 PM · 1.5 hrs</small>
+        </div>
+        <button type="button" class="ts-btn ts-btn-ghost ts-btn-sm shrink-0">Change</button>
+      </div>
+    </div>
+    <div class="ts-field">
+      <label class="ts-field-label" for="subject">Subject</label>
+      <input class="ts-input" id="subject" name="subject" type="text" value="Change 5 Nov lesson from 1.5 to 2.0 hrs" />
+    </div>
+    <div class="ts-field">
+      <label class="ts-field-label" for="details">Details</label>
+      <textarea class="ts-textarea" id="details" name="details" rows="3" aria-describedby="details-help">Jordan asked for an extra 30 minutes of highway practice on 5 Nov. Please change the duration to 2.0 hrs.</textarea>
+      <p class="ts-field-help" id="details-help">Say what happened and what you need changed.</p>
+    </div>
+    <p class="ts-notice ts-notice-info"><!-- @icon circle-alert --> This goes to the Brampton office. You’ll get an email when they reply or resolve it.</p>
+    <div class="hidden items-center gap-3 laptop:flex">
+      <button type="submit" class="ts-btn ts-btn-primary ts-btn-lg w-auto">Send Ticket</button>
+      <button type="reset" class="ts-btn ts-btn-ghost ts-btn-lg w-auto">Cancel</button>
+    </div>
+  </form>
+</section>

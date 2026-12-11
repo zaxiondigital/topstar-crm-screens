@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex" />
+  <title>Top Star CRM · Screens</title>
+  <link rel="icon" href="./images/logo-star.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="./src/styles/main.css" />
+</head>
+<body>
+<header class="border-b border-border bg-surface-raised">
+  <div class="mx-auto flex max-w-[1200px] flex-wrap items-center gap-4 px-4 py-4 tablet:px-6">
+    <img src="./images/logo-full.png" alt="Top Star Driving School" width="148" height="48" class="h-12 w-[148px] object-contain" />
+    <div class="min-w-0 flex-1">
+      <h1 class="text-title-1">Top Star CRM · Screens</h1>
+      <p class="text-small text-ink-muted">Every screen works at Mobile 390, Tablet 768, Laptop 1280 and Desktop 1440. Resize the window to see each layout.</p>
+    </div>
+    <a href="./components.html" class="ts-btn">Components</a>
+  </div>
+</header>
+<main class="mx-auto flex max-w-[1200px] flex-col gap-10 px-4 py-8 tablet:px-6">
+  <section class="flex flex-col gap-4">
+    <div><h2 class="text-title-2">Sign-in</h2><p class="text-small text-ink-muted">Instructors and office staff</p></div>
+    <ul class="grid gap-3 tablet:grid-cols-2 desktop:grid-cols-3">
+      <li class="ts-card flex flex-col gap-3">
+        <a href="./pages/a1-sign-in.html" class="flex items-start gap-3 text-ink no-underline">
+          <span class="ts-badge">A1</span>
+          <span class="min-w-0 flex-1"><span class="block text-title-3">Sign In</span><span class="block text-small text-ink-muted">Sign in with email or username and password.</span></span>
+          <!-- @icon chevron-right class="size-5 shrink-0 text-ink-muted" -->
+        </a>
+        <div class="flex flex-wrap gap-2"><a href="./pages/a1-sign-in-error.html" class="ts-btn ts-btn-sm">Error</a></div>
+      </li>
+      <li class="ts-card flex flex-col gap-3">
+        <a href="./pages/a2-enter-code.html" class="flex items-start gap-3 text-ink no-underline">
+          <span class="ts-badge">A2</span>
+          <span class="min-w-0 flex-1"><span class="block text-title-3">Enter Code</span><span class="block text-small text-ink-muted">Second step of signing in: the 6-digit code sent by email.</span></span>
+          <!-- @icon chevron-right class="size-5 shrink-0 text-ink-muted" -->
+        </a>
+        <div class="flex flex-wrap gap-2"><a href="./pages/a2-enter-code-wrong.html" class="ts-btn ts-btn-sm">Wrong code</a><a href="./pages/a2-enter-code-expired.html" class="ts-btn ts-btn-sm">Expired</a><a href="./pages/a2-enter-code-locked.html" class="ts-btn ts-btn-sm">Locked</a></div>
+      </li>
+      <li class="ts-card flex flex-col gap-3">
+        <a href="./pages/a3-forgot-password.html" class="flex items-start gap-3 text-ink no-underline">
+          <span class="ts-badge">A3</span>
+          <span class="min-w-0 flex-1"><span class="block text-title-3">Forgot Password</span><span class="block text-small text-ink-muted">Ask for a link by email to set a new password.</span></span>
+          <!-- @icon chevron-right class="size-5 shrink-0 text-ink-muted" -->
+        </a>
+        <div class="flex flex-wrap gap-2"><a href="./pages/a3-forgot-password-error.html" class="ts-btn ts-btn-sm">Email problem</a><a href="./pages/a3-forgot-password-sent.html" class="ts-btn ts-btn-sm">Email sent</a></div>
+      </li>
+      <li class="ts-card flex flex-col gap-3">
+        <a href="./pages/a4-reset-password.html" class="flex items-start gap-3 text-ink no-underline">
+          <span class="ts-badge">A4</span>
+          <span class="min-w-0 flex-1"><span class="block text-title-3">Reset Password</span><span class="block text-small text-ink-muted">Opened from the reset email. Set a new password.</span></span>
+          <!-- @icon chevron-right class="size-5 shrink-0 text-ink-muted" -->
+        </a>
+        <div class="flex flex-wrap gap-2"><a href="./pages/a4-reset-password-mismatch.html" class="ts-btn ts-btn-sm">Mismatch</a><a href="./pages/a4-reset-password-expired.html" class="ts-btn ts-btn-sm">Link expired</a><a href="./pages/a4-reset-password-success.html" class="ts-btn ts-btn-sm">Success</a></div>
+      </li>
+    </ul>
+  </section>
+  <section class="flex flex-col gap-4">
+    <div><h2 class="text-title-2">Instructor app</h2><p class="text-small text-ink-muted">Instructors</p></div>
+    <ul class="grid gap-3 tablet:grid-cols-2 desktop:grid-cols-3">
+      <li class="ts-card flex flex-col gap-3">
+        <a href="./pages/n1-today.html" class="flex items-start gap-3 text-ink no-underline">
+          <span class="ts-badge">N1</span>
+          <span class="min-w-0 flex-1"><span class="block text-title-3">Home (Today)</span><span class="block text-small text-ink-muted">Today’s lessons on a timeline, hours this week, students; quick actions on laptop and desktop.</span></span>
+          <!-- @icon chevron-right class="size-5 shrink-0 text-ink-muted" -->
+        </a>
+      </li>
+      <li class="ts-card flex flex-col gap-3">
+        <a href="./pages/n2-my-students.html" class="flex items-start gap-3 text-ink no-underline">
+          <span class="ts-badge">N2</span>
+          <span class="min-w-0 flex-1"><span class="block text-title-3">My Students</span><span class="block text-small text-ink-muted">Assigned students with progress and home intersection.</span></span>
+          <!-- @icon chevron-right class="size-5 shrink-0 text-ink-muted" -->
+        </a>
+      </li>
+      <li class="ts-card flex flex-col gap-3">
+        <a href="./pages/n3-student-card.html" class="flex items-start gap-3 text-ink no-underline">
+          <span class="ts-badge">N3</span>
+          <span class="min-w-0 flex-1"><span class="block text-title-3">Student Card</span><span class="block text-small text-ink-muted">Contact, training progress by track, and recent lessons.</span></span>
+          <!-- @icon chevron-right class="size-5 shrink-0 text-ink-muted" -->
+        </a>
+        <div class="flex flex-wrap gap-2"><a href="./pages/n3-student-card-mark-complete.html" class="ts-btn ts-btn-sm">Mark complete</a></div>
+      </li>
+      <li class="ts-card flex flex-col gap-3">
+        <a href="./pages/n4-log-lesson.html" class="flex items-start gap-3 text-ink no-underline">
+          <span class="ts-badge">N4</span>
+          <span class="min-w-0 flex-1"><span class="block text-title-3">Log Lesson</span><span class="block text-small text-ink-muted">Record a finished in-car lesson.</span></span>
+          <!-- @icon chevron-right class="size-5 shrink-0 text-ink-muted" -->
+        </a>
+        <div class="flex flex-wrap gap-2"><a href="./pages/n4-log-lesson-success.html" class="ts-btn ts-btn-sm">Lesson logged</a></div>
+      </li>
+      <li class="ts-card flex flex-col gap-3">
+        <a href="./pages/n5-lesson-history.html" class="flex items-start gap-3 text-ink no-underline">
+          <span class="ts-badge">N5</span>
+          <span class="min-w-0 flex-1"><span class="block text-title-3">Lesson History</span><span class="block text-small text-ink-muted">Logged lessons, editable for 24 hours.</span></span>
+          <!-- @icon chevron-right class="size-5 shrink-0 text-ink-muted" -->
+        </a>
+      </li>
+      <li class="ts-card flex flex-col gap-3">
+        <a href="./pages/n6-my-hours.html" class="flex items-start gap-3 text-ink no-underline">
+          <span class="ts-badge">N6</span>
+          <span class="min-w-0 flex-1"><span class="block text-title-3">My Hours</span><span class="block text-small text-ink-muted">Hours and earnings for the pay period.</span></span>
+          <!-- @icon chevron-right class="size-5 shrink-0 text-ink-muted" -->
+        </a>
+        <div class="flex flex-wrap gap-2"><a href="./pages/n6-payout-history.html" class="ts-btn ts-btn-sm">Payout History</a></div>
+      </li>
+      <li class="ts-card flex flex-col gap-3">
+        <a href="./pages/n7-raise-ticket.html" class="flex items-start gap-3 text-ink no-underline">
+          <span class="ts-badge">N7</span>
+          <span class="min-w-0 flex-1"><span class="block text-title-3">Tickets</span><span class="block text-small text-ink-muted">Ask the office for help and follow up.</span></span>
+          <!-- @icon chevron-right class="size-5 shrink-0 text-ink-muted" -->
+        </a>
+        <div class="flex flex-wrap gap-2"><a href="./pages/n7-my-tickets.html" class="ts-btn ts-btn-sm">My Tickets</a><a href="./pages/n7-ticket-detail.html" class="ts-btn ts-btn-sm">Ticket Detail</a><a href="./pages/n7-ticket-detail-resolved.html" class="ts-btn ts-btn-sm">Resolved</a><a href="./pages/n7-ticket-detail-declined.html" class="ts-btn ts-btn-sm">Declined</a></div>
+      </li>
+      <li class="ts-card flex flex-col gap-3">
+        <a href="./pages/n8-my-availability.html" class="flex items-start gap-3 text-ink no-underline">
+          <span class="ts-badge">N8</span>
+          <span class="min-w-0 flex-1"><span class="block text-title-3">My Availability</span><span class="block text-small text-ink-muted">Weekly teaching hours and time off.</span></span>
+          <!-- @icon chevron-right class="size-5 shrink-0 text-ink-muted" -->
+        </a>
+        <div class="flex flex-wrap gap-2"><a href="./pages/n8-add-time-off.html" class="ts-btn ts-btn-sm">Add time off</a></div>
+      </li>
+      <li class="ts-card flex flex-col gap-3">
+        <a href="./pages/a6-my-profile.html" class="flex items-start gap-3 text-ink no-underline">
+          <span class="ts-badge">A6</span>
+          <span class="min-w-0 flex-1"><span class="block text-title-3">My Profile</span><span class="block text-small text-ink-muted">Details, photo, branches, licence and password.</span></span>
+          <!-- @icon chevron-right class="size-5 shrink-0 text-ink-muted" -->
+        </a>
+        <div class="flex flex-wrap gap-2"><a href="./pages/a6-my-profile-password-updated.html" class="ts-btn ts-btn-sm">Password updated</a><a href="./pages/a6-change-password.html" class="ts-btn ts-btn-sm">Change Password</a><a href="./pages/a6-change-password-wrong-current.html" class="ts-btn ts-btn-sm">Wrong current password</a></div>
+      </li>
+    </ul>
+  </section>
+  <section class="flex flex-col gap-4">
+    <div><h2 class="text-title-2">Student payment</h2><p class="text-small text-ink-muted">Students, no account needed</p></div>
+    <ul class="grid gap-3 tablet:grid-cols-2 desktop:grid-cols-3">
+      <li class="ts-card flex flex-col gap-3">
+        <a href="./pages/p1-student-id-lookup.html" class="flex items-start gap-3 text-ink no-underline">
+          <span class="ts-badge">P1</span>
+          <span class="min-w-0 flex-1"><span class="block text-title-3">Student ID Lookup</span><span class="block text-small text-ink-muted">Start a payment with the Student ID.</span></span>
+          <!-- @icon chevron-right class="size-5 shrink-0 text-ink-muted" -->
+        </a>
+        <div class="flex flex-wrap gap-2"><a href="./pages/p1-code-sent.html" class="ts-btn ts-btn-sm">Code sent</a></div>
+      </li>
+      <li class="ts-card flex flex-col gap-3">
+        <a href="./pages/p2-email-code.html" class="flex items-start gap-3 text-ink no-underline">
+          <span class="ts-badge">P2</span>
+          <span class="min-w-0 flex-1"><span class="block text-title-3">Email Code</span><span class="block text-small text-ink-muted">Enter the 6-digit code emailed to the student.</span></span>
+          <!-- @icon chevron-right class="size-5 shrink-0 text-ink-muted" -->
+        </a>
+        <div class="flex flex-wrap gap-2"><a href="./pages/p2-email-code-wrong.html" class="ts-btn ts-btn-sm">Wrong code</a><a href="./pages/p2-email-code-expired.html" class="ts-btn ts-btn-sm">Expired</a><a href="./pages/p2-email-code-locked.html" class="ts-btn ts-btn-sm">Locked</a></div>
+      </li>
+      <li class="ts-card flex flex-col gap-3">
+        <a href="./pages/p3-payment-summary.html" class="flex items-start gap-3 text-ink no-underline">
+          <span class="ts-badge">P3</span>
+          <span class="min-w-0 flex-1"><span class="block text-title-3">Payment Summary</span><span class="block text-small text-ink-muted">Balance, past payments and how much to pay now.</span></span>
+          <!-- @icon chevron-right class="size-5 shrink-0 text-ink-muted" -->
+        </a>
+        <div class="flex flex-wrap gap-2"><a href="./pages/p3-another-amount.html" class="ts-btn ts-btn-sm">Another amount</a></div>
+      </li>
+      <li class="ts-card flex flex-col gap-3">
+        <a href="./pages/p4-payment-successful.html" class="flex items-start gap-3 text-ink no-underline">
+          <span class="ts-badge">P4</span>
+          <span class="min-w-0 flex-1"><span class="block text-title-3">Payment Successful</span><span class="block text-small text-ink-muted">Receipt details and the new balance.</span></span>
+          <!-- @icon chevron-right class="size-5 shrink-0 text-ink-muted" -->
+        </a>
+        <div class="flex flex-wrap gap-2"><a href="./pages/p4-paid-in-full.html" class="ts-btn ts-btn-sm">Paid in full</a></div>
+      </li>
+      <li class="ts-card flex flex-col gap-3">
+        <a href="./pages/p5-payment-not-completed.html" class="flex items-start gap-3 text-ink no-underline">
+          <span class="ts-badge">P5</span>
+          <span class="min-w-0 flex-1"><span class="block text-title-3">Payment Not Completed</span><span class="block text-small text-ink-muted">Declined or cancelled. Nothing was charged.</span></span>
+          <!-- @icon chevron-right class="size-5 shrink-0 text-ink-muted" -->
+        </a>
+        <div class="flex flex-wrap gap-2"><a href="./pages/p5-cancelled.html" class="ts-btn ts-btn-sm">Cancelled</a></div>
+      </li>
+    </ul>
+  </section>
+</main>
+</body>
+</html>

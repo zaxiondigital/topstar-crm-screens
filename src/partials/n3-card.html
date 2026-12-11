@@ -1,0 +1,106 @@
+<!-- N3 Student Card content (used by n3-student-card and n3-student-card-mark-complete). Goes inside the app shell with bar="page". -->
+      <div class="px-4 pt-5 pb-8 tablet:px-6 laptop:p-0">
+        <div class="mx-auto flex w-full max-w-[560px] flex-col gap-8 laptop:max-w-none laptop:gap-6">
+          <section class="ts-card flex flex-col gap-4 p-5" aria-label="Student">
+            <div class="flex items-center gap-4">
+              <span class="ts-avatar ts-avatar-lg" aria-hidden="true">JP</span>
+              <div class="flex min-w-0 flex-1 flex-col gap-1">
+                <h1 class="text-title-1 laptop:text-display">Jordan Patel</h1>
+                <p class="text-small text-ink-muted">TS-2026-0412 · Brampton</p>
+                <p class="text-body">BDE Full Course — Value</p>
+              </div>
+              <div class="hidden items-center gap-3 laptop:flex">
+                <button type="button" class="ts-btn"><!-- @icon phone --> Call</button>
+                <button type="button" class="ts-btn"><!-- @icon map-pin --> Navigate</button>
+                <a href="./n4-log-lesson.html" class="ts-btn ts-btn-primary"><!-- @icon plus --> Log Lesson</a>
+              </div>
+            </div>
+            <hr class="border-border" />
+            <div class="flex flex-col gap-3 laptop:flex-row laptop:gap-8">
+              <div class="ts-contact laptop:flex-none">
+                <span class="ts-contact-icon"><!-- @icon phone --></span>
+                <div class="ts-contact-text laptop:flex-none laptop:whitespace-nowrap"><small>Phone</small><strong>(905) 555-0148</strong></div>
+                <button type="button" class="ts-btn ts-btn-sm laptop:hidden"><!-- @icon phone --> Call</button>
+              </div>
+              <div class="ts-contact laptop:flex-none">
+                <span class="ts-contact-icon"><!-- @icon map-pin --></span>
+                <div class="ts-contact-text laptop:flex-none laptop:whitespace-nowrap"><small>Home Intersection</small><strong>Steeles Ave &amp; Kennedy Rd</strong></div>
+                <button type="button" class="ts-btn ts-btn-sm laptop:hidden"><!-- @icon map-pin --> Navigate</button>
+              </div>
+            </div>
+          </section>
+
+          <div class="contents laptop:grid laptop:grid-cols-2 laptop:items-start laptop:gap-6">
+            <section class="flex flex-col gap-3" aria-labelledby="training-title">
+              <div class="flex flex-col gap-1">
+                <h2 id="training-title" class="text-title-2">Training Progress</h2>
+                <p class="text-small text-ink-muted">2 of 3 tracks complete</p>
+              </div>
+              <div class="ts-card flex flex-col gap-4 p-5">
+                <div class="ts-track ts-track-done">
+                  <span class="ts-track-step"><!-- @icon check --><span class="ts-sr">Done</span></span>
+                  <div class="ts-track-text">
+                    <div class="ts-track-top"><strong>Online Course</strong><span class="ts-badge ts-badge-success ts-badge-label">Complete</span></div>
+                    <p class="text-small text-ink-muted">Completed 15 Oct 2026 · Marked by Admin</p>
+                  </div>
+                </div>
+                <hr class="border-border" />
+                <div class="ts-track ts-track-done">
+                  <span class="ts-track-step"><!-- @icon check --><span class="ts-sr">Done</span></span>
+                  <div class="ts-track-text">
+                    <div class="ts-track-top"><strong>In-Class (4-Day BDE)</strong><span class="ts-badge ts-badge-success ts-badge-label">Complete</span></div>
+                    <p class="text-small text-ink-muted">Completed 22 Oct 2026 · Marked by Admin</p>
+                  </div>
+                </div>
+                <hr class="border-border" />
+                <div class="ts-track">
+                  <span class="ts-track-step">3</span>
+                  <div class="ts-track-text">
+                    <div class="ts-track-top"><strong>In-Car Training</strong><span class="ts-badge ts-badge-label">In Progress</span></div>
+                    <p class="text-small text-ink-muted">5 lessons logged</p>
+                    <div class="ts-progress">
+                      <div class="ts-progress-head"><strong class="text-body">In-car hours</strong><span>7.5 / 10.0 hrs</span></div>
+                      <div class="ts-progress-track"><div class="ts-progress-fill" style="width: 75%"></div></div>
+                    </div>
+                    <a href="./n3-student-card-mark-complete.html" class="ts-btn ts-btn-sm">Mark Track Complete</a>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <section class="flex flex-col gap-3" aria-labelledby="lessons-title">
+              <div class="flex items-center gap-3">
+                <div class="flex min-w-0 flex-1 flex-col gap-1">
+                  <h2 id="lessons-title" class="text-title-2">Lessons</h2>
+                  <p class="text-small text-ink-muted">5 lessons · 7.5 hrs logged</p>
+                </div>
+                <a href="./n5-lesson-history.html" class="ts-btn ts-btn-ghost ts-btn-sm"><!-- @icon arrow-right --> View All</a>
+              </div>
+              <ul class="ts-card flex flex-col gap-3 p-5">
+                <li class="flex items-center gap-3">
+                  <div class="flex min-w-0 flex-1 flex-col"><p class="text-body font-semibold">Thu, 12 Nov · 1.5 hrs</p><p class="text-small text-ink-muted">City Turns, Lane Changes</p></div>
+                  <span class="ts-badge ts-badge-warning ts-badge-label"><!-- @icon clock class="size-3.5 shrink-0" --> Editable · 23h left</span>
+                </li>
+                <li aria-hidden="true"><hr class="border-border" /></li>
+                <li class="flex items-center gap-3">
+                  <div class="flex min-w-0 flex-1 flex-col"><p class="text-body font-semibold">Thu, 5 Nov · 1.5 hrs</p><p class="text-small text-ink-muted">City intersections, mirror checks</p></div>
+                  <span class="ts-badge ts-badge-label"><!-- @icon lock class="size-3.5 shrink-0" --> Locked</span>
+                </li>
+                <li aria-hidden="true"><hr class="border-border" /></li>
+                <li class="flex items-center gap-3">
+                  <div class="flex min-w-0 flex-1 flex-col"><p class="text-body font-semibold">Thu, 29 Oct · 1.5 hrs</p><p class="text-small text-ink-muted">Parallel and reverse parking</p></div>
+                  <span class="ts-badge ts-badge-label"><!-- @icon lock class="size-3.5 shrink-0" --> Locked</span>
+                </li>
+              </ul>
+            </section>
+          </div>
+
+          <div class="flex flex-col items-start gap-2">
+            <p class="text-small text-ink-muted">Limited view: you see contact details and training only. Payments and office notes stay with the office.</p>
+            <a href="./n7-raise-ticket.html" class="ts-btn ts-btn-ghost ts-btn-sm"><!-- @icon arrow-right --> Raise a Ticket About This Student</a>
+          </div>
+        </div>
+      </div>
+      <div class="ts-actionbar sticky bottom-16 z-10 tablet:px-26 laptop:hidden">
+        <a href="./n4-log-lesson.html" class="ts-btn ts-btn-primary ts-btn-lg">Log Lesson for Jordan</a>
+      </div>

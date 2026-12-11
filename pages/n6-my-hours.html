@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- @include head title="My Hours" -->
+</head>
+<!-- N6 My Hours (Figma: N6 My Hours / Mobile 390 31:1971, Tablet 768 31:2258, Laptop 1280 31:2511, Desktop 1440 31:2804) -->
+<!-- @include app-shell-start active="hours" title="My Hours" main="flex flex-col gap-6 px-4 pt-5 pb-8 tablet:p-6 laptop:gap-8 laptop:p-8 desktop:p-10" -->
+      <header class="flex items-center gap-3">
+        <div class="flex min-w-0 flex-1 flex-col gap-1">
+          <h1 class="text-title-1 laptop:text-display">My Hours</h1>
+          <p class="text-ink-muted">Mike Thompson · INS-0102 · Brampton</p>
+        </div>
+        <div class="hidden shrink-0 gap-3 laptop:flex">
+          <button type="button" class="ts-btn">Download PDF</button>
+          <button type="button" class="ts-btn">Export CSV</button>
+        </div>
+      </header>
+
+      <div class="flex flex-col gap-3 tablet:flex-row tablet:items-end tablet:gap-4">
+        <nav class="ts-seg ts-seg-fill w-full tablet:flex-1 laptop:w-80 laptop:flex-none" aria-label="My Hours view">
+          <a href="./n6-my-hours.html" aria-current="page">This Period</a>
+          <a href="./n6-payout-history.html">Payout History</a>
+        </nav>
+        <div class="ts-field tablet:flex-1 laptop:w-80 laptop:flex-none">
+          <label class="ts-field-label" for="period">Pay Period</label>
+          <button type="button" id="period" class="ts-select" aria-haspopup="listbox"><!-- @icon calendar-days --><span>This Week · 9 – 15 Nov</span><!-- @icon chevron-down --></button>
+        </div>
+      </div>
+
+      <div class="flex flex-col gap-6 laptop:flex-row laptop:gap-4">
+        <section class="flex flex-col gap-3 rounded-lg bg-surface-inverse p-5 text-ink-inverse laptop:min-w-0 laptop:flex-1" aria-label="Estimated earnings">
+          <p class="text-label uppercase">Estimated Earnings · This Week</p>
+          <p class="text-display">$568.75 CAD</p>
+          <p><span class="ts-badge ts-badge-live ts-badge-label">Open · closes Sun, 15 Nov at 11:59 PM</span></p>
+          <p class="text-small">Paid by direct deposit on Fri, 20 Nov to RBC ••••4821</p>
+        </section>
+        <div class="grid grid-cols-2 gap-3 tablet:gap-4 laptop:w-[456px] laptop:gap-3 desktop:w-[528px]">
+          <div class="ts-tile"><p class="ts-tile-label">Total Hours</p><p class="ts-tile-value">17.5h</p><p class="ts-tile-unit">11 lessons · 1 road test</p></div>
+          <div class="ts-tile"><p class="ts-tile-label">Hourly Rate</p><p class="ts-tile-value">$32.50</p><p class="ts-tile-unit">Contract base rate</p></div>
+        </div>
+      </div>
+
+      <div class="flex flex-col gap-6 tablet:flex-row tablet:gap-4">
+        <section class="ts-card flex flex-col gap-4 p-5 tablet:min-w-0 tablet:flex-1" aria-labelledby="by-day">
+          <div class="flex gap-3">
+            <div class="flex min-w-0 flex-1 flex-col gap-1">
+              <h2 id="by-day" class="text-title-3">Hours by Day</h2>
+              <p class="text-small text-ink-muted">Mon, 9 Nov – Sun, 15 Nov</p>
+            </div>
+            <ul class="flex shrink-0 flex-col gap-1 text-small text-ink-muted">
+              <li class="flex items-center gap-2"><span class="size-2.5 rounded-[2px] bg-brand-ink"></span>In-car</li>
+              <li class="flex items-center gap-2"><span class="size-2.5 rounded-[2px] bg-info"></span>Road test</li>
+            </ul>
+          </div>
+          <div class="ts-bars h-[244px]">
+            <div class="ts-daybar"><span>4.5h</span><span class="ts-daybar-stack rounded-t-[4px]"><i class="ts-daybar-car h-[100px]"></i></span><b>Mon</b></div>
+            <div class="ts-daybar"><span>4.0h</span><span class="ts-daybar-stack rounded-t-[4px]"><i class="ts-daybar-car h-[100px]"></i></span><b>Tue</b></div>
+            <div class="ts-daybar"><span>6.0h</span><span class="ts-daybar-stack rounded-t-[4px]"><i class="ts-daybar-road h-[100px]"></i><i class="ts-daybar-car h-[100px]"></i></span><b>Wed</b></div>
+            <div class="ts-daybar ts-daybar-today"><span>3.0h</span><span class="ts-daybar-stack rounded-t-[4px]"><i class="ts-daybar-car h-[100px]"></i></span><b>Thu</b></div>
+            <div class="ts-daybar ts-daybar-empty"><span>–</span><span class="ts-daybar-stack rounded-t-[4px]"><i></i></span><b>Fri</b></div>
+            <div class="ts-daybar ts-daybar-empty"><span>–</span><span class="ts-daybar-stack rounded-t-[4px]"><i></i></span><b>Sat</b></div>
+            <div class="ts-daybar ts-daybar-empty"><span>–</span><span class="ts-daybar-stack rounded-t-[4px]"><i></i></span><b>Sun</b></div>
+          </div>
+          <p class="text-small text-ink-muted">Wed includes a 2.5h G2 road test escort at Brampton DriveTest Centre.</p>
+        </section>
+
+        <section class="ts-card flex flex-col gap-4 p-5 tablet:min-w-0 tablet:flex-1 laptop:w-[380px] laptop:flex-none desktop:w-[420px]" aria-labelledby="breakdown">
+          <h2 id="breakdown" class="text-title-3">Pay Breakdown</h2>
+          <div class="ts-payline p-0">
+            <div><p class="ts-payline-label">In-car lessons</p><p class="ts-payline-detail">11 lessons · 15.0 hrs × $32.50</p></div>
+            <p class="ts-payline-amount">$487.50</p>
+          </div>
+          <div class="ts-payline p-0">
+            <div><p class="ts-payline-label">Road test escort</p><p class="ts-payline-detail">1 test (Ethan Brooks, G2) · 2.5 hrs × $32.50</p></div>
+            <p class="ts-payline-amount">$81.25</p>
+          </div>
+          <hr class="border-border" />
+          <div class="ts-payline p-0">
+            <div><p class="ts-payline-label">Gross pay (before tax)</p><p class="ts-payline-detail">From your logged lessons</p></div>
+            <p class="ts-payline-amount text-title-3">$568.75</p>
+          </div>
+        </section>
+      </div>
+
+      <div class="grid grid-cols-2 gap-3 laptop:hidden">
+        <button type="button" class="ts-btn">Download PDF</button>
+        <button type="button" class="ts-btn">Export CSV</button>
+      </div>
+
+      <section class="flex flex-col gap-3" aria-labelledby="daily">
+        <div class="flex items-center gap-3">
+          <div class="flex min-w-0 flex-1 flex-col gap-1">
+            <h2 id="daily" class="text-title-2">Daily Sessions</h2>
+            <p class="text-small text-ink-muted">Tap a day to see each lesson.</p>
+          </div>
+          <a href="./n5-lesson-history.html" class="ts-btn ts-btn-ghost ts-btn-sm shrink-0"><!-- @icon arrow-right --> Full Log</a>
+        </div>
+        <div class="ts-card overflow-hidden p-0">
+          <div class="border-b border-border">
+            <button type="button" class="ts-dayhead gap-3 border-t-0 p-4" aria-expanded="true">
+              <span class="ts-dayhead-chev"><!-- @icon chevron-down --></span>
+              <span class="ts-dayhead-text gap-1"><strong>Thu, 12 Nov</strong><small>2 lessons · 3.0 hrs</small></span>
+              <span class="ts-dayhead-amount">$97.50</span>
+            </button>
+            <div class="bg-surface-sunken py-2">
+              <p class="ts-session last:pb-2"><span><strong>Maya Lin</strong><small>9:00 AM – 10:30 AM · Lesson 2 · Highway merging</small></span><span>$48.75</span></p>
+              <p class="ts-session last:pb-2"><span><strong>Jordan Patel</strong><small>11:30 AM – 1:00 PM · Lesson 5 · City Turns, Lane Changes</small></span><span>$48.75</span></p>
+            </div>
+          </div>
+          <div class="border-b border-border">
+            <button type="button" class="ts-dayhead gap-3 border-t-0 p-4" aria-expanded="false">
+              <span class="ts-dayhead-chev"><!-- @icon chevron-right --></span>
+              <span class="ts-dayhead-text gap-1"><span class="flex items-center gap-2"><strong>Wed, 11 Nov</strong><span class="ts-badge ts-badge-info ts-badge-label"><!-- @icon car class="size-3.5 shrink-0" --> Road Test</span></span><small>3 lessons + 1 road test · 6.0 hrs</small></span>
+              <span class="ts-dayhead-amount">$195.00</span>
+            </button>
+          </div>
+          <div class="border-b border-border">
+            <button type="button" class="ts-dayhead gap-3 border-t-0 p-4" aria-expanded="false">
+              <span class="ts-dayhead-chev"><!-- @icon chevron-right --></span>
+              <span class="ts-dayhead-text gap-1"><strong>Tue, 10 Nov</strong><small>3 lessons · 4.0 hrs</small></span>
+              <span class="ts-dayhead-amount">$130.00</span>
+            </button>
+          </div>
+          <div>
+            <button type="button" class="ts-dayhead gap-3 border-t-0 p-4" aria-expanded="false">
+              <span class="ts-dayhead-chev"><!-- @icon chevron-right --></span>
+              <span class="ts-dayhead-text gap-1"><strong>Mon, 9 Nov</strong><small>3 lessons · 4.5 hrs</small></span>
+              <span class="ts-dayhead-amount">$146.25</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <div class="flex flex-col gap-6 laptop:flex-row laptop:items-start laptop:gap-4">
+        <button type="button" class="ts-card flex w-full items-center gap-3 text-left laptop:min-w-0 laptop:flex-1" aria-expanded="false">
+          <span class="flex min-w-0 flex-1 flex-col"><span class="font-semibold">Pay Rules and Deposit Dates</span><span class="text-small text-ink-muted">Rates, cutoffs and when you get paid</span></span>
+          <span class="text-ink-muted"><!-- @icon chevron-down --></span>
+        </button>
+        <section class="ts-card flex flex-col items-start gap-3 p-5 laptop:min-w-0 laptop:flex-1" aria-labelledby="dispute">
+          <h2 id="dispute" class="font-semibold">Hours or rate look wrong?</h2>
+          <p class="text-small text-ink-muted">Raise a ticket before this week closes on Sun, 15 Nov at 11:59 PM so the office can fix it before payday.</p>
+          <a href="./n7-raise-ticket.html" class="ts-btn">Raise a Ticket</a>
+        </section>
+      </div>
+<!-- @include app-shell-end active="hours" -->
+</html>

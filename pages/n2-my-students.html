@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- @include head title="My Students" -->
+</head>
+<!-- N2 My Students (Figma: N2 My Students / Mobile 390 39:3245, Tablet 768 39:3534, Laptop 1280 39:3759, Desktop 1440 39:3997) -->
+<!-- @include app-shell-start active="students" title="My Students" main="flex flex-col gap-5 px-4 pt-5 pb-8 tablet:px-6 laptop:gap-6 laptop:p-8 desktop:p-10" -->
+      <div class="flex flex-col gap-1">
+        <h1 class="text-title-1 laptop:text-display">My Students</h1>
+        <p class="text-body text-ink-muted">5 students assigned to you<span class="hidden laptop:inline">. Select a student to open their card.</span></p>
+      </div>
+
+      <div class="flex flex-col gap-3 tablet:flex-row tablet:items-end laptop:gap-4">
+        <div class="ts-field tablet:flex-1 laptop:w-[340px] laptop:flex-none">
+          <label class="ts-field-label" for="search">Search</label>
+          <input class="ts-input" id="search" name="search" type="search" placeholder="Name or student ID" />
+        </div>
+        <div class="ts-seg ts-seg-fill w-full tablet:w-[358px] laptop:w-[420px]" role="group" aria-label="Filter students">
+          <button type="button" aria-pressed="true">All (5)</button>
+          <button type="button" aria-pressed="false">In Progress (4)</button>
+          <button type="button" aria-pressed="false">Completed (1)</button>
+        </div>
+      </div>
+
+      <ul class="grid gap-3 tablet:grid-cols-2 laptop:grid-cols-3 desktop:hidden" aria-label="Students">
+          <li class="ts-item ts-studentitem ts-stretch">
+            <div class="ts-student-top">
+              <span class="ts-avatar" aria-hidden="true">EB</span>
+              <div><a href="./n3-student-card.html" class="ts-stretch-link ts-item-name block">Ethan Brooks</a><p class="ts-item-meta">TS-2026-0455 · Brampton</p></div>
+              <span class="ts-badge ts-badge-label">In Progress</span>
+            </div>
+            <p class="ts-place"><!-- @icon map-pin --> Queen St &amp; Airport Rd</p>
+            <div class="ts-progress">
+              <div class="ts-progress-head"><strong class="text-body">In-car hours</strong><span class="flex items-center gap-1">1.5 / 10.0 hrs</span></div>
+              <div class="ts-progress-track"><div class="ts-progress-fill" style="width: 15%"></div></div>
+            </div>
+            <p class="ts-item-meta">In a lesson now · until 11:30 AM</p>
+            <div class="flex gap-2">
+              <button type="button" class="ts-btn flex-1 whitespace-nowrap"><!-- @icon phone --> Call</button>
+              <a href="./n4-log-lesson.html" class="ts-btn flex-1 whitespace-nowrap"><!-- @icon plus --> Log Lesson</a>
+            </div>
+          </li>
+          <li class="ts-item ts-studentitem ts-stretch">
+            <div class="ts-student-top">
+              <span class="ts-avatar" aria-hidden="true">JP</span>
+              <div><a href="./n3-student-card.html" class="ts-stretch-link ts-item-name block">Jordan Patel</a><p class="ts-item-meta">TS-2026-0412 · Brampton</p></div>
+              <span class="ts-badge ts-badge-label">In Progress</span>
+            </div>
+            <p class="ts-place"><!-- @icon map-pin --> Steeles Ave &amp; Kennedy Rd</p>
+            <div class="ts-progress">
+              <div class="ts-progress-head"><strong class="text-body">In-car hours</strong><span class="flex items-center gap-1">7.5 / 10.0 hrs</span></div>
+              <div class="ts-progress-track"><div class="ts-progress-fill" style="width: 75%"></div></div>
+            </div>
+            <p class="ts-item-meta">Last lesson: Today</p>
+            <div class="flex gap-2">
+              <button type="button" class="ts-btn flex-1 whitespace-nowrap"><!-- @icon phone --> Call</button>
+              <a href="./n4-log-lesson.html" class="ts-btn flex-1 whitespace-nowrap"><!-- @icon plus --> Log Lesson</a>
+            </div>
+          </li>
+          <li class="ts-item ts-studentitem ts-stretch">
+            <div class="ts-student-top">
+              <span class="ts-avatar" aria-hidden="true">ML</span>
+              <div><a href="./n3-student-card.html" class="ts-stretch-link ts-item-name block">Maya Lin</a><p class="ts-item-meta">TS-2026-0398 · Mississauga</p></div>
+              <span class="ts-badge ts-badge-label">In Progress</span>
+            </div>
+            <p class="ts-place"><!-- @icon map-pin --> Hurontario St &amp; Dundas St</p>
+            <div class="ts-progress">
+              <div class="ts-progress-head"><strong class="text-body">In-car hours</strong><span class="flex items-center gap-1">7.5 / 10.0 hrs</span></div>
+              <div class="ts-progress-track"><div class="ts-progress-fill" style="width: 75%"></div></div>
+            </div>
+            <p class="ts-item-meta">Last lesson: Today</p>
+            <div class="flex gap-2">
+              <button type="button" class="ts-btn flex-1 whitespace-nowrap"><!-- @icon phone --> Call</button>
+              <a href="./n4-log-lesson.html" class="ts-btn flex-1 whitespace-nowrap"><!-- @icon plus --> Log Lesson</a>
+            </div>
+          </li>
+          <li class="ts-item ts-studentitem ts-stretch">
+            <div class="ts-student-top">
+              <span class="ts-avatar" aria-hidden="true">PS</span>
+              <div><a href="./n3-student-card.html" class="ts-stretch-link ts-item-name block">Priya Sharma</a><p class="ts-item-meta">TS-2026-0311 · Brampton</p></div>
+              <span class="ts-badge ts-badge-success ts-badge-label">Complete</span>
+            </div>
+            <p class="ts-place"><!-- @icon map-pin --> Bovaird Dr &amp; Main St</p>
+            <div class="ts-progress ts-progress-done">
+              <div class="ts-progress-head"><strong class="text-body">In-car hours</strong><span class="flex items-center gap-1"><span class="text-success"><!-- @icon check class="size-4 shrink-0" --></span>10.0 / 10.0 hrs</span></div>
+              <div class="ts-progress-track"><div class="ts-progress-fill" style="width: 100%"></div></div>
+            </div>
+            <p class="ts-item-meta">Road test: Today, 2:00 PM</p>
+            <div class="flex gap-2">
+              <button type="button" class="ts-btn flex-1 whitespace-nowrap"><!-- @icon phone --> Call</button>
+            </div>
+          </li>
+          <li class="ts-item ts-studentitem ts-stretch">
+            <div class="ts-student-top">
+              <span class="ts-avatar" aria-hidden="true">SK</span>
+              <div><a href="./n3-student-card.html" class="ts-stretch-link ts-item-name block">Sarah Khan</a><p class="ts-item-meta">TS-2026-0491 · Mississauga</p></div>
+              <span class="ts-badge ts-badge-label">In Progress</span>
+            </div>
+            <p class="ts-place"><!-- @icon map-pin --> Dixie Rd &amp; Burnhamthorpe Rd</p>
+            <div class="ts-progress">
+              <div class="ts-progress-head"><strong class="text-body">In-car hours</strong><span class="flex items-center gap-1">3.0 / 10.0 hrs</span></div>
+              <div class="ts-progress-track"><div class="ts-progress-fill" style="width: 30%"></div></div>
+            </div>
+            <p class="ts-item-meta">Last lesson: Today · not logged yet</p>
+            <div class="flex gap-2">
+              <button type="button" class="ts-btn flex-1 whitespace-nowrap"><!-- @icon phone --> Call</button>
+              <a href="./n4-log-lesson.html" class="ts-btn flex-1 whitespace-nowrap"><!-- @icon plus --> Log Lesson</a>
+            </div>
+          </li>
+      </ul>
+
+      <table class="ts-studenttable hidden desktop:table">
+        <colgroup><col /><col class="w-[186px]" /><col class="w-[166px]" /><col class="w-[196px]" /><col class="w-[166px]" /><col class="w-[168px]" /></colgroup>
+        <thead>
+          <tr><th scope="col">Student</th><th scope="col">Home Intersection</th><th scope="col">In-Car Hours</th><th scope="col">Latest</th><th scope="col">Status</th><th scope="col"><span class="ts-sr">Actions</span></th></tr>
+        </thead>
+        <tbody>
+            <tr class="ts-stretch">
+              <td><div class="flex items-center gap-3"><span class="ts-avatar" aria-hidden="true">EB</span><div class="min-w-0"><a href="./n3-student-card.html" class="ts-stretch-link block text-body font-semibold">Ethan Brooks</a><p class="text-small text-ink-muted">TS-2026-0455 · Brampton</p></div></div></td>
+              <td>Queen St &amp; Airport Rd</td>
+              <td><span class="text-body">1.5 / 10.0 hrs</span><span class="ts-studenttable-track"><i style="width: 15%"></i></span></td>
+              <td class="text-ink-muted">In a lesson now · until 11:30 AM</td>
+              <td><span class="ts-badge ts-badge-label">In Progress</span></td>
+              <td><a href="./n4-log-lesson.html" class="ts-btn ts-btn-sm"><!-- @icon plus --> Log Lesson</a></td>
+            </tr>
+            <tr class="ts-stretch">
+              <td><div class="flex items-center gap-3"><span class="ts-avatar" aria-hidden="true">JP</span><div class="min-w-0"><a href="./n3-student-card.html" class="ts-stretch-link block text-body font-semibold">Jordan Patel</a><p class="text-small text-ink-muted">TS-2026-0412 · Brampton</p></div></div></td>
+              <td>Steeles Ave &amp; Kennedy Rd</td>
+              <td><span class="text-body">7.5 / 10.0 hrs</span><span class="ts-studenttable-track"><i style="width: 75%"></i></span></td>
+              <td class="text-ink-muted">Last lesson: Today</td>
+              <td><span class="ts-badge ts-badge-label">In Progress</span></td>
+              <td><a href="./n4-log-lesson.html" class="ts-btn ts-btn-sm"><!-- @icon plus --> Log Lesson</a></td>
+            </tr>
+            <tr class="ts-stretch">
+              <td><div class="flex items-center gap-3"><span class="ts-avatar" aria-hidden="true">ML</span><div class="min-w-0"><a href="./n3-student-card.html" class="ts-stretch-link block text-body font-semibold">Maya Lin</a><p class="text-small text-ink-muted">TS-2026-0398 · Mississauga</p></div></div></td>
+              <td>Hurontario St &amp; Dundas St</td>
+              <td><span class="text-body">7.5 / 10.0 hrs</span><span class="ts-studenttable-track"><i style="width: 75%"></i></span></td>
+              <td class="text-ink-muted">Last lesson: Today</td>
+              <td><span class="ts-badge ts-badge-label">In Progress</span></td>
+              <td><a href="./n4-log-lesson.html" class="ts-btn ts-btn-sm"><!-- @icon plus --> Log Lesson</a></td>
+            </tr>
+            <tr class="ts-stretch">
+              <td><div class="flex items-center gap-3"><span class="ts-avatar" aria-hidden="true">PS</span><div class="min-w-0"><a href="./n3-student-card.html" class="ts-stretch-link block text-body font-semibold">Priya Sharma</a><p class="text-small text-ink-muted">TS-2026-0311 · Brampton</p></div></div></td>
+              <td>Bovaird Dr &amp; Main St</td>
+              <td><span class="text-body">10.0 / 10.0 hrs</span><span class="ts-studenttable-track is-done"><i style="width: 100%"></i></span></td>
+              <td class="text-ink-muted">Road test: Today, 2:00 PM</td>
+              <td><span class="ts-badge ts-badge-success ts-badge-label">Complete</span></td>
+              <td><button type="button" class="ts-btn ts-btn-sm"><!-- @icon phone --> Call</button></td>
+            </tr>
+            <tr class="ts-stretch">
+              <td><div class="flex items-center gap-3"><span class="ts-avatar" aria-hidden="true">SK</span><div class="min-w-0"><a href="./n3-student-card.html" class="ts-stretch-link block text-body font-semibold">Sarah Khan</a><p class="text-small text-ink-muted">TS-2026-0491 · Mississauga</p></div></div></td>
+              <td>Dixie Rd &amp; Burnhamthorpe Rd</td>
+              <td><span class="text-body">3.0 / 10.0 hrs</span><span class="ts-studenttable-track"><i style="width: 30%"></i></span></td>
+              <td class="text-ink-muted">Last lesson: Today · not logged yet</td>
+              <td><span class="ts-badge ts-badge-label">In Progress</span></td>
+              <td><a href="./n4-log-lesson.html" class="ts-btn ts-btn-sm"><!-- @icon plus --> Log Lesson</a></td>
+            </tr>
+        </tbody>
+      </table>
+
+      <p class="hidden text-small text-ink-muted laptop:block">You see only the students the office has assigned to you. Home intersection is shown instead of the full address.</p>
+<!-- @include app-shell-end active="students" -->
+</html>

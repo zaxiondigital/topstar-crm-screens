@@ -1,0 +1,22 @@
+<!--
+  Auth flow layout (A2–A4). Like auth-start, but the AuthBrandPanel (Figma 67:1361)
+  takes its own headline and sub text, and the mobile page has no logo or footer.
+  Params: headline, sub, foot (panel footer), pt (mobile top padding class, e.g. pt-6 or pt-8).
+  Also used by P1–P2 (student payments), which share this layout.
+  Close with the auth-flow-end include.
+-->
+<body class="bg-surface-raised tablet:bg-surface laptop:bg-surface-raised">
+<div class="min-h-dvh laptop:flex">
+  <aside class="sticky top-0 hidden h-dvh w-[560px] shrink-0 flex-col justify-between gap-6 bg-surface-inverse p-12 text-ink-inverse laptop:flex desktop:w-[640px]">
+    <div class="flex items-center gap-3">
+      <img src="../images/logo-star.svg" alt="" width="32" height="32" class="size-8" />
+      <p class="text-title-3 whitespace-nowrap">Top Star Driving School</p>
+    </div>
+    <div class="flex flex-col gap-4">
+      <p class="text-display">{{headline}}</p>
+      <p class="text-body opacity-72">{{sub}}</p>
+    </div>
+    <p class="text-small opacity-60">{{foot}}</p>
+  </aside>
+  <main class="flex min-h-dvh flex-1 flex-col tablet:items-center tablet:justify-center tablet:py-16 laptop:py-12">
+    <div class="flex flex-col gap-6 px-4 {{pt}} pb-8 tablet:w-[482px] tablet:rounded-xl tablet:border tablet:border-border tablet:bg-surface-raised tablet:p-10 tablet:shadow-md laptop:w-[400px] laptop:rounded-none laptop:border-0 laptop:p-0 laptop:shadow-none">

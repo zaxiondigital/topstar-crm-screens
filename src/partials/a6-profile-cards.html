@@ -1,0 +1,82 @@
+<!-- A6 My Profile cards (Figma A6 My Profile). Mobile/tablet: one column in Figma order; laptop+: two columns.
+     Params: pwmeta = text under "Password" (e.g. "Last changed 14 Aug 2026"). -->
+<div class="flex flex-col gap-4 laptop:grid laptop:max-w-[1040px] laptop:grid-cols-[minmax(0,1fr)_380px] laptop:items-start laptop:gap-6 desktop:grid-cols-[596px_420px]">
+  <div class="contents laptop:flex laptop:flex-col laptop:gap-6">
+    <section class="ts-card order-1 flex items-center gap-4 tablet:p-5 laptop:order-none" aria-label="Photo">
+      <span class="ts-avatar size-16 text-title-2 laptop:size-[72px]" aria-hidden="true"><img src="../images/avatar-instructor.svg" alt="" width="64" height="64" class="size-full rounded-full" /></span>
+      <div class="flex min-w-0 flex-1 flex-col gap-1">
+        <p class="text-title-2">Mike Thompson</p>
+        <p class="text-small text-ink-muted">Instructor · INS-0102</p>
+        <div class="flex flex-col items-start gap-1 pt-1">
+          <button type="button" class="ts-btn ts-btn-sm">Change Photo</button>
+          <p class="text-small text-ink-muted">JPG or PNG, up to 2 MB</p>
+        </div>
+      </div>
+    </section>
+
+    <form class="ts-card order-2 flex flex-col gap-4 tablet:p-5 laptop:order-none" action="./a6-my-profile.html" aria-labelledby="contact-title">
+      <h2 id="contact-title" class="text-title-2">Contact Details</h2>
+      <div class="ts-field">
+        <label class="ts-field-label" for="{{idp}}fullname">Full Name</label>
+        <input class="ts-input" id="{{idp}}fullname" name="fullname" type="text" autocomplete="name" value="Mike Thompson" />
+      </div>
+      <div class="ts-field">
+        <label class="ts-field-label" for="{{idp}}phone">Phone Number</label>
+        <input class="ts-input" id="{{idp}}phone" name="phone" type="tel" autocomplete="tel" value="(416) 555-0182" aria-describedby="{{idp}}phone-help" />
+        <p class="ts-field-help" id="{{idp}}phone-help">Students and the office use this to reach you.</p>
+      </div>
+      <div class="flex flex-col gap-3">
+        <dl class="flex flex-col gap-3">
+          <div class="ts-info"><dt>Email (used to sign in)</dt><dd>mike.thompson@topstardriving.com <span class="ts-info-lock" title="Locked"><!-- @icon lock class="size-3.5 shrink-0" --></span></dd></div>
+          <div class="ts-info"><dt>Username</dt><dd>mthompson <span class="ts-info-lock" title="Locked"><!-- @icon lock class="size-3.5 shrink-0" --></span></dd></div>
+        </dl>
+        <p class="text-small text-ink-muted">Ask the office to change your email or username.</p>
+      </div>
+      <button type="submit" class="ts-btn ts-btn-primary ts-btn-lg">Save Changes</button>
+    </form>
+  </div>
+
+  <div class="contents laptop:flex laptop:flex-col laptop:gap-6">
+    <section class="ts-card order-5 flex flex-col gap-4 tablet:p-5 laptop:order-none" aria-labelledby="security-title">
+      <h2 id="security-title" class="text-title-2">Sign-In and Security</h2>
+      <div class="flex items-center gap-3">
+        <div class="flex min-w-0 flex-1 flex-col gap-0.5">
+          <p class="font-semibold">Password</p>
+          <p class="text-small text-ink-muted">{{pwmeta}}</p>
+        </div>
+        <a href="./a6-change-password.html" class="ts-btn shrink-0">Change Password</a>
+      </div>
+      <hr class="border-border" />
+      <div class="flex flex-col gap-1">
+        <div class="flex items-center gap-2">
+          <p class="min-w-0 flex-1 font-semibold">Two-Step Sign-In</p>
+          <span class="ts-badge ts-badge-success ts-badge-label"><!-- @icon check class="size-3.5 shrink-0" --> On</span>
+        </div>
+        <p class="text-small text-ink-muted">Each sign-in asks for a 6-digit code sent to m***@topstardriving.com. It is required for all staff and cannot be turned off.</p>
+      </div>
+    </section>
+
+    <section class="ts-card order-4 flex flex-col gap-4 tablet:p-5 laptop:order-none" aria-labelledby="licence-title">
+      <div class="flex flex-col items-start gap-2 tablet:flex-row tablet:items-center">
+        <h2 id="licence-title" class="text-title-2 tablet:min-w-0 tablet:flex-1">Instructor Licence</h2>
+        <span class="ts-badge ts-badge-warning ts-badge-label"><!-- @icon clock class="size-3.5 shrink-0" --> Expires in 42 days</span>
+      </div>
+      <dl class="grid grid-cols-2 gap-6">
+        <div class="ts-info"><dt>MTO licence number</dt><dd>MTO-INS-78412</dd></div>
+        <div class="ts-info"><dt>Expiry date</dt><dd>Thu, 24 Dec 2026</dd></div>
+      </dl>
+      <p class="text-small text-ink-muted">The office keeps this up to date. When you renew, send them your new licence.</p>
+    </section>
+
+    <section class="ts-card order-3 flex flex-col gap-4 tablet:p-5 laptop:order-none" aria-labelledby="branches-title">
+      <h2 id="branches-title" class="text-title-2">My Branches</h2>
+      <ul class="flex flex-wrap gap-2">
+        <li class="ts-badge ts-badge-label"><!-- @icon map-pin class="size-3.5 shrink-0" --> Brampton</li>
+        <li class="ts-badge ts-badge-label"><!-- @icon map-pin class="size-3.5 shrink-0" --> Mississauga</li>
+      </ul>
+      <p class="text-small text-ink-muted">The office assigns your branches.</p>
+    </section>
+  </div>
+
+  <a href="./a1-sign-in.html" class="ts-btn ts-btn-ghost ts-btn-lg order-6 laptop:hidden"><!-- @icon log-out --> Sign Out</a>
+</div>

@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- @include head title="Home" -->
+</head>
+<!-- N1 Today, shown as Home (Figma: N1 Today / Mobile 390 12:3, Tablet 768 14:247, Laptop 1280 14:563, Desktop 1440 14:905) -->
+<!-- @include app-shell-start active="today" title="Home" main="flex flex-col gap-6 px-4 pt-4 pb-8 tablet:p-6 laptop:gap-8 laptop:p-8 desktop:p-10" -->
+      <header class="flex items-center justify-between gap-4">
+        <div class="flex flex-col gap-1 whitespace-nowrap">
+          <h1 class="text-title-1 laptop:text-display">Hi, Mike</h1>
+          <p class="text-small text-ink-muted laptop:text-body">Thu, 12 Nov 2026 · 2 lessons today</p>
+        </div>
+        <div class="hidden items-center gap-3 tablet:flex">
+          <a href="./n4-log-lesson.html" class="ts-btn ts-btn-primary"><!-- @icon plus --> Log Lesson</a>
+        </div>
+      </header>
+
+      <div class="flex flex-col gap-6 laptop:grid laptop:grid-cols-[minmax(0,1fr)_320px] laptop:grid-rows-[auto_1fr] laptop:items-start desktop:grid-cols-[minmax(0,1fr)_340px]">
+        <section class="grid grid-cols-3 gap-3 laptop:col-start-2 laptop:row-start-1 laptop:grid-cols-1" aria-label="Summary">
+          <div class="ts-tile"><p class="ts-tile-label">Today</p><p class="ts-tile-value">2</p><p class="ts-tile-unit">lessons</p></div>
+          <div class="ts-tile"><p class="ts-tile-label">This Week</p><p class="ts-tile-value">11.5h</p><p class="ts-tile-unit">teaching</p></div>
+          <div class="ts-tile"><p class="ts-tile-label">Students</p><p class="ts-tile-value">8</p><p class="ts-tile-unit">assigned</p></div>
+        </section>
+
+        <section class="ts-card flex flex-col gap-4 tablet:p-5 laptop:col-start-1 laptop:row-span-2 laptop:row-start-1" aria-labelledby="schedule-title">
+          <div class="flex items-center justify-between gap-2">
+            <h2 id="schedule-title" class="text-title-2">Schedule</h2>
+            <div class="flex items-center">
+              <a href="./n8-my-availability.html" class="ts-btn ts-btn-ghost laptop:hidden">Availability</a>
+              <a href="./n5-lesson-history.html" class="ts-btn ts-btn-ghost">History</a>
+            </div>
+          </div>
+          <div class="flex flex-col gap-4 tablet:flex-row tablet:items-center tablet:justify-between laptop:flex-col laptop:items-stretch desktop:flex-row desktop:items-center">
+            <div class="flex items-center gap-2">
+              <button type="button" class="ts-btn">Today</button>
+              <button type="button" class="ts-btn size-11 p-0" aria-label="Previous day"><!-- @icon chevron-left --></button>
+              <button type="button" class="ts-btn size-11 p-0" aria-label="Next day"><!-- @icon chevron-right --></button>
+              <p class="text-body font-semibold whitespace-nowrap">Thu, 12 Nov 2026</p>
+            </div>
+            <div class="ts-seg ts-seg-fill w-full tablet:w-80 laptop:w-full desktop:w-80" role="group" aria-label="View">
+              <button type="button" aria-pressed="true">Day</button>
+              <button type="button" aria-pressed="false">Week</button>
+              <button type="button" aria-pressed="false">Month</button>
+              <button type="button" aria-pressed="false">Year</button>
+            </div>
+          </div>
+
+          <div class="ts-timeline">
+            <div class="ts-timeslot"><span class="ts-timeslot-time">8 AM</span><span class="ts-timeslot-slot"><span class="ts-timeslot-rule"></span></span></div>
+            <div class="ts-timeslot"><span class="ts-timeslot-time">9 AM</span><span class="ts-timeslot-slot"><span class="ts-timeslot-rule"></span></span></div>
+            <div class="ts-timeslot">
+              <span class="ts-timeslot-time">10 AM</span>
+              <div class="ts-timeslot-slot">
+                <span class="ts-timeslot-rule"></span>
+                <article class="ts-calevent ts-calevent-now">
+                  <span class="ts-calevent-accent"></span>
+                  <div class="ts-calevent-body">
+                    <div class="ts-calevent-time">
+                      <span class="ts-badge ts-badge-live ts-badge-label">In Progress</span>
+                      <p class="ts-calevent-when">10:00 AM – 11:30 AM <small>· 1.5h</small></p>
+                    </div>
+                    <a href="./n3-student-card.html" class="ts-calevent-student">
+                      <span class="ts-calevent-who">
+                        <span class="ts-calevent-name">Ethan Brooks</span>
+                        <span class="ts-calevent-meta">TS-2026-0455 · Lesson 2 of 10</span>
+                        <span class="ts-calevent-place"><!-- @icon map-pin --> Queen St &amp; Airport Rd</span>
+                      </span>
+                      <!-- @icon chevron-right -->
+                    </a>
+                    <div class="ts-calevent-actions">
+                      <button type="button" class="ts-btn"><!-- @icon phone --> Call</button>
+                      <button type="button" class="ts-btn"><!-- @icon map-pin --> Navigate</button>
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </div>
+            <div class="ts-timeslot ts-timeslot-now"><span class="ts-timeslot-time">10:45 AM</span><span class="ts-timeslot-slot" aria-hidden="true"><span class="ts-timeslot-dot"></span><span class="ts-timeslot-line"></span></span></div>
+            <div class="ts-timeslot"><span class="ts-timeslot-time">11 AM</span><span class="ts-timeslot-slot"><span class="ts-timeslot-rule"></span></span></div>
+            <div class="ts-timeslot">
+              <span class="ts-timeslot-time">12 PM</span>
+              <div class="ts-timeslot-slot">
+                <span class="ts-timeslot-rule"></span>
+                <article class="ts-calevent">
+                  <span class="ts-calevent-accent"></span>
+                  <div class="ts-calevent-body">
+                    <div class="ts-calevent-time">
+                      <span class="ts-badge ts-badge-label"><!-- @icon clock class="size-3.5 shrink-0" --> Scheduled</span>
+                      <p class="ts-calevent-when">12:00 PM – 1:30 PM <small>· 1.5h</small></p>
+                    </div>
+                    <a href="./n3-student-card.html" class="ts-calevent-student">
+                      <span class="ts-calevent-who">
+                        <span class="ts-calevent-name">Sarah Khan</span>
+                        <span class="ts-calevent-meta">TS-2026-0491 · Lesson 3 of 10</span>
+                        <span class="ts-calevent-place"><!-- @icon map-pin --> Dixie Rd &amp; Burnhamthorpe Rd</span>
+                      </span>
+                      <!-- @icon chevron-right -->
+                    </a>
+                    <div class="ts-calevent-actions">
+                      <button type="button" class="ts-btn"><!-- @icon phone --> Call</button>
+                      <button type="button" class="ts-btn"><!-- @icon map-pin --> Navigate</button>
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </div>
+            <div class="ts-timeslot"><span class="ts-timeslot-time">1 PM</span><span class="ts-timeslot-slot"><span class="ts-timeslot-rule"></span></span></div>
+            <div class="ts-timeslot"><span class="ts-timeslot-time">2 PM</span><span class="ts-timeslot-slot"><span class="ts-timeslot-rule"></span></span></div>
+            <div class="ts-timeslot"><span class="ts-timeslot-time">3 PM</span><span class="ts-timeslot-slot"><span class="ts-timeslot-rule"></span></span></div>
+            <div class="ts-timeslot"><span class="ts-timeslot-time">4 PM</span><span class="ts-timeslot-slot"><span class="ts-timeslot-rule"></span></span></div>
+            <div class="ts-timeslot"><span class="ts-timeslot-time">5 PM</span><span class="ts-timeslot-slot"><span class="ts-timeslot-rule"></span></span></div>
+          </div>
+
+          <p class="border-t border-border pt-3 text-small text-ink-muted">2 lessons scheduled · 3.0h total</p>
+        </section>
+
+        <!-- Quick Actions: laptop and desktop only. On mobile/tablet, Availability opens from the Schedule header. -->
+        <section class="hidden flex-col gap-3 laptop:col-start-2 laptop:row-start-2 laptop:flex" aria-labelledby="quick-title">
+          <h2 id="quick-title" class="text-title-2">Quick Actions</h2>
+          <div class="grid gap-3 tablet:grid-cols-2 laptop:grid-cols-1">
+            <a href="./n4-log-lesson.html" class="ts-quick ts-quick-brand"><span class="ts-quick-icon"><!-- @icon circle-plus --></span><span class="ts-quick-label">Log Lesson</span><!-- @icon chevron-right --></a>
+            <a href="./n8-my-availability.html" class="ts-quick"><span class="ts-quick-icon"><!-- @icon calendar-clock --></span><span class="ts-quick-label">My Availability</span><!-- @icon chevron-right --></a>
+            <a href="./n6-my-hours.html" class="ts-quick"><span class="ts-quick-icon"><!-- @icon clock --></span><span class="ts-quick-label">My Hours</span><!-- @icon chevron-right --></a>
+            <a href="./n7-raise-ticket.html" class="ts-quick"><span class="ts-quick-icon"><!-- @icon life-buoy --></span><span class="ts-quick-label">Raise a Ticket</span><!-- @icon chevron-right --></a>
+          </div>
+        </section>
+      </div>
+<!-- @include app-shell-end active="today" -->
+</html>

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- @include head title="Pay Your Balance" -->
+</head>
+<!-- P3 Payment Summary, another amount (Figma: P3 Payment Summary / Mobile 390 / Another Amount 85:10316; layout from 85:10445, 85:10569, 85:10697) -->
+<body class="bg-surface">
+<!-- @include pay-header -->
+<main class="flex flex-col items-center px-4 pt-6 pb-8 tablet:px-6 tablet:pt-8 tablet:pb-12 laptop:px-8">
+  <div class="flex w-full flex-col gap-6 tablet:w-[560px] laptop:w-full laptop:max-w-[1040px] desktop:max-w-[1120px]">
+    <!-- @include pay-summary-top -->
+    <div class="flex flex-col gap-6 laptop:flex-row laptop:items-start laptop:gap-8">
+      <div class="flex flex-col gap-6 laptop:w-[600px] laptop:shrink-0 desktop:w-[640px]">
+        <!-- @include pay-balance -->
+        <form class="flex flex-col gap-3" action="./p4-payment-successful.html">
+          <fieldset class="flex flex-col gap-3" aria-labelledby="pay-amount-title">
+            <h2 class="text-title-3" id="pay-amount-title">How much do you want to pay?</h2>
+            <label class="ts-amount">
+              <input type="radio" name="amount" value="full" data-href="./p3-payment-summary.html" />
+              <span class="ts-amount-text"><strong>Full balance</strong><small>Pay everything you owe</small></span>
+              <span class="ts-amount-value">$389.87</span>
+            </label>
+            <label class="ts-amount is-selected">
+              <input type="radio" name="amount" value="other" checked />
+              <span class="ts-amount-text"><strong>Another amount</strong><small>Minimum $100.00</small></span>
+            </label>
+          </fieldset>
+          <div class="ts-field">
+            <label class="ts-field-label" for="custom-amount">Amount (CAD)</label>
+            <input class="ts-input is-focus" id="custom-amount" name="custom-amount" type="text" inputmode="decimal" value="$200.00" aria-describedby="custom-amount-help" />
+            <p class="ts-field-help" id="custom-amount-help">You’ll still owe $189.87 after this payment.</p>
+          </div>
+          <div class="ts-notice ts-notice-info"><!-- @icon circle-alert --><p>You’ll finish on Converge’s secure card page (Elavon). We email your receipt right after you pay.</p></div>
+          <button type="submit" class="ts-btn ts-btn-primary ts-btn-lg">Pay $200.00</button>
+        </form>
+      </div>
+      <div class="flex flex-col laptop:min-w-0 laptop:flex-1">
+        <!-- @include pay-history -->
+      </div>
+    </div>
+  </div>
+</main>
+</body>
+</html>

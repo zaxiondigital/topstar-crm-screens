@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- @include head title="Payout History" -->
+</head>
+<!-- N6 My Hours / Payout History (Figma: N6 My Hours / Mobile 390 / Payout History 56:5288, Tablet 768 56:5469, Laptop 1280 56:5647, Desktop 1440 56:5887) -->
+<!-- @include app-shell-start active="hours" title="Payout History" main="flex flex-col gap-6 px-4 pt-4 pb-8 tablet:p-6 laptop:gap-8 laptop:p-8 desktop:p-10" -->
+      <header class="flex items-center gap-4">
+        <div class="flex min-w-0 flex-1 flex-col gap-1">
+          <h1 class="text-title-1 laptop:text-display">My Hours</h1>
+          <p class="text-ink-muted">Mike Thompson · INS-0102 · Brampton</p>
+        </div>
+        <button type="button" class="ts-btn hidden shrink-0 laptop:inline-flex">Download 2026 (PDF)</button>
+      </header>
+
+      <div class="flex flex-col gap-4 tablet:flex-row tablet:items-end">
+        <nav class="ts-seg ts-seg-fill w-full tablet:flex-1 laptop:w-80 laptop:flex-none" aria-label="My Hours view">
+          <a href="./n6-my-hours.html">This Period</a>
+          <a href="./n6-payout-history.html" aria-current="page">Payout History</a>
+        </nav>
+        <div class="ts-field tablet:flex-1 laptop:w-[200px] laptop:flex-none">
+          <label class="ts-field-label" for="year">Year</label>
+          <button type="button" id="year" class="ts-select" aria-haspopup="listbox"><span>2026</span><!-- @icon chevron-down --></button>
+        </div>
+      </div>
+
+      <section class="grid grid-cols-2 items-start gap-3 tablet:gap-4 laptop:grid-cols-3" aria-label="Summary">
+        <div class="ts-tile"><p class="ts-tile-label">Paid in 2026</p><p class="ts-tile-value">$19,142.50</p><p class="ts-tile-unit">589.0 hrs over 43 weeks</p></div>
+        <div class="ts-tile hidden laptop:flex"><p class="ts-tile-label">Average Week</p><p class="ts-tile-value">$445.17</p><p class="ts-tile-unit">13.7 hrs</p></div>
+        <div class="ts-tile"><p class="ts-tile-label">Next Deposit</p><p class="ts-tile-value">Fri, 13 Nov</p><p class="ts-tile-unit">$520.00 for 2 – 8 Nov</p></div>
+      </section>
+
+      <!-- Mobile/tablet: PayoutItem cards -->
+      <section class="flex flex-col gap-6 laptop:hidden" aria-labelledby="deposits">
+        <div class="flex items-center gap-2">
+          <h2 id="deposits" class="min-w-0 flex-1 text-title-2">Deposits</h2>
+          <button type="button" class="ts-btn ts-btn-sm shrink-0">Download 2026 (PDF)</button>
+        </div>
+        <div class="grid items-start gap-3 tablet:grid-cols-2">
+          <article class="ts-item">
+            <div class="ts-item-top"><p class="ts-item-title">Fri, 20 Nov</p><span class="ts-badge ts-badge-label"><!-- @icon clock class="size-3.5 shrink-0" --> Scheduled</span></div>
+            <p class="ts-item-amount">$568.75 <small>est.</small></p>
+            <p class="ts-item-meta">Pay period 9 – 15 Nov · 17.5 hrs</p>
+            <p class="ts-item-note">Estimate until the week closes Sun, 15 Nov, 11:59 PM</p>
+          </article>
+          <article class="ts-item">
+            <div class="ts-item-top"><p class="ts-item-title">Fri, 13 Nov</p><span class="ts-badge ts-badge-label"><!-- @icon clock class="size-3.5 shrink-0" --> Scheduled</span></div>
+            <p class="ts-item-amount">$520.00</p>
+            <p class="ts-item-meta">Pay period 2 – 8 Nov · 16.0 hrs</p>
+            <p class="ts-item-note">Week closed. Final amount, paid tomorrow.</p>
+          </article>
+          <article class="ts-item">
+            <div class="ts-item-top"><p class="ts-item-title">Fri, 6 Nov</p><span class="ts-badge ts-badge-success ts-badge-label"><!-- @icon check class="size-3.5 shrink-0" --> Paid</span></div>
+            <p class="ts-item-amount">$601.25</p>
+            <p class="ts-item-meta">Pay period 26 Oct – 1 Nov · 18.5 hrs</p>
+            <button type="button" class="ts-btn ts-btn-ghost ts-btn-sm ml-0">View Pay Stub</button>
+          </article>
+          <article class="ts-item">
+            <div class="ts-item-top"><p class="ts-item-title">Fri, 30 Oct</p><span class="ts-badge ts-badge-success ts-badge-label"><!-- @icon check class="size-3.5 shrink-0" --> Paid</span></div>
+            <p class="ts-item-amount">$487.50</p>
+            <p class="ts-item-meta">Pay period 19 – 25 Oct · 15.0 hrs</p>
+            <button type="button" class="ts-btn ts-btn-ghost ts-btn-sm ml-0">View Pay Stub</button>
+          </article>
+          <article class="ts-item">
+            <div class="ts-item-top"><p class="ts-item-title">Fri, 23 Oct</p><span class="ts-badge ts-badge-success ts-badge-label"><!-- @icon check class="size-3.5 shrink-0" --> Paid</span></div>
+            <p class="ts-item-amount">$471.25</p>
+            <p class="ts-item-meta">Pay period 12 – 18 Oct · 14.5 hrs</p>
+            <button type="button" class="ts-btn ts-btn-ghost ts-btn-sm ml-0">View Pay Stub</button>
+          </article>
+          <article class="ts-item">
+            <div class="ts-item-top"><p class="ts-item-title">Fri, 16 Oct</p><span class="ts-badge ts-badge-success ts-badge-label"><!-- @icon check class="size-3.5 shrink-0" --> Paid</span></div>
+            <p class="ts-item-amount">$487.50</p>
+            <p class="ts-item-meta">Pay period 5 – 11 Oct · 15.0 hrs</p>
+            <p class="ts-item-note">Includes 1.5 hrs ($48.75) added by ticket TK-1029</p>
+            <button type="button" class="ts-btn ts-btn-ghost ts-btn-sm ml-0">View Pay Stub</button>
+          </article>
+        </div>
+      </section>
+
+      <!-- Laptop/desktop: PayoutItem rows -->
+      <div class="ts-card hidden px-4 py-2 laptop:block">
+        <table class="ts-payout-table">
+          <caption class="sr-only">Deposits</caption>
+          <thead>
+            <tr>
+              <th class="w-[166px]">Deposit date</th>
+              <th>Pay period</th>
+              <th class="w-24 text-right">Hours</th>
+              <th class="w-[136px] text-right">Amount</th>
+              <th class="w-[146px]">Status</th>
+              <th class="w-[130px]"><span class="sr-only">Action</span></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="font-semibold">Fri, 20 Nov</td>
+              <td>9 – 15 Nov<small>Estimate until the week closes Sun, 15 Nov, 11:59 PM</small></td>
+              <td class="text-right">17.5 hrs</td>
+              <td class="text-right font-semibold">$568.75</td>
+              <td><span class="ts-badge ts-badge-label"><!-- @icon clock class="size-3.5 shrink-0" --> Scheduled</span></td>
+              <td><small>Estimate</small></td>
+            </tr>
+            <tr>
+              <td class="font-semibold">Fri, 13 Nov</td>
+              <td>2 – 8 Nov<small>Week closed. Final amount, paid tomorrow.</small></td>
+              <td class="text-right">16.0 hrs</td>
+              <td class="text-right font-semibold">$520.00</td>
+              <td><span class="ts-badge ts-badge-label"><!-- @icon clock class="size-3.5 shrink-0" --> Scheduled</span></td>
+              <td></td>
+            </tr>
+            <tr>
+              <td class="font-semibold">Fri, 6 Nov</td>
+              <td>26 Oct – 1 Nov</td>
+              <td class="text-right">18.5 hrs</td>
+              <td class="text-right font-semibold">$601.25</td>
+              <td><span class="ts-badge ts-badge-success ts-badge-label"><!-- @icon check class="size-3.5 shrink-0" --> Paid</span></td>
+              <td><button type="button" class="ts-btn ts-btn-ghost ts-btn-sm">View Pay Stub</button></td>
+            </tr>
+            <tr>
+              <td class="font-semibold">Fri, 30 Oct</td>
+              <td>19 – 25 Oct</td>
+              <td class="text-right">15.0 hrs</td>
+              <td class="text-right font-semibold">$487.50</td>
+              <td><span class="ts-badge ts-badge-success ts-badge-label"><!-- @icon check class="size-3.5 shrink-0" --> Paid</span></td>
+              <td><button type="button" class="ts-btn ts-btn-ghost ts-btn-sm">View Pay Stub</button></td>
+            </tr>
+            <tr>
+              <td class="font-semibold">Fri, 23 Oct</td>
+              <td>12 – 18 Oct</td>
+              <td class="text-right">14.5 hrs</td>
+              <td class="text-right font-semibold">$471.25</td>
+              <td><span class="ts-badge ts-badge-success ts-badge-label"><!-- @icon check class="size-3.5 shrink-0" --> Paid</span></td>
+              <td><button type="button" class="ts-btn ts-btn-ghost ts-btn-sm">View Pay Stub</button></td>
+            </tr>
+            <tr>
+              <td class="font-semibold">Fri, 16 Oct</td>
+              <td>5 – 11 Oct<small>Includes 1.5 hrs ($48.75) added by ticket TK-1029</small></td>
+              <td class="text-right">15.0 hrs</td>
+              <td class="text-right font-semibold">$487.50</td>
+              <td><span class="ts-badge ts-badge-success ts-badge-label"><!-- @icon check class="size-3.5 shrink-0" --> Paid</span></td>
+              <td><button type="button" class="ts-btn ts-btn-ghost ts-btn-sm">View Pay Stub</button></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="flex flex-col items-start gap-6 laptop:flex-row-reverse laptop:items-center laptop:gap-4">
+        <button type="button" class="ts-btn ts-btn-ghost shrink-0">Show Earlier Deposits</button>
+        <p class="text-small text-ink-muted laptop:min-w-0 laptop:flex-1">Amounts are before tax and paid by direct deposit to RBC ••••4821 every Friday for the week before. The office issues your T4 in February.</p>
+      </div>
+<!-- @include app-shell-end active="hours" -->
+</html>

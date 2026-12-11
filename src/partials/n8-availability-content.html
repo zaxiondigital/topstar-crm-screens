@@ -1,0 +1,113 @@
+<!-- N8 My Availability content (Figma N8 My Availability). Used by n8-my-availability and n8-add-time-off (page behind the sheet). -->
+<div class="mx-auto flex w-full max-w-[560px] flex-col gap-8 pb-8 laptop:max-w-none laptop:pb-0">
+  <header class="flex flex-col gap-1">
+    <h1 class="text-title-1 laptop:text-display">My Availability</h1>
+    <p class="text-ink-muted">The office can only book your lessons inside these hours.</p>
+  </header>
+  <div class="flex flex-col gap-8 laptop:grid laptop:grid-cols-[minmax(0,1fr)_360px] laptop:items-start desktop:grid-cols-[680px_400px]">
+    <section class="flex flex-col gap-3 laptop:gap-4 laptop:rounded-lg laptop:border laptop:border-border laptop:bg-surface-raised laptop:p-5 laptop:shadow-sm" aria-labelledby="weekly-title">
+      <div class="flex flex-col gap-1">
+        <h2 id="weekly-title" class="text-title-2">Weekly Hours</h2>
+        <p class="text-small text-ink-muted">Repeats every week · 51 hrs over 6 days</p>
+      </div>
+      <form id="weekly-hours" action="./n8-my-availability.html" class="ts-card px-4 py-1 laptop:rounded-none laptop:border-0 laptop:p-0 laptop:shadow-none">
+        <div class="ts-availdays">
+            <div class="ts-availday gap-3" role="group" aria-label="Monday">
+              <button type="button" class="ts-switch" role="switch" aria-checked="true" aria-label="Available on Monday"></button>
+              <strong class="w-10 font-semibold laptop:w-[110px]"><span class="laptop:hidden">Mon</span><span class="hidden laptop:inline">Monday</span></strong>
+              <span class="ts-availday-times gap-3 laptop:flex-none">
+                <button type="button" class="ts-select justify-center laptop:w-[120px]" aria-label="Monday start"><span class="flex-none">8:00 AM</span></button>
+                <span aria-hidden="true">–</span>
+                <button type="button" class="ts-select justify-center laptop:w-[120px]" aria-label="Monday end"><span class="flex-none">6:00 PM</span></button>
+              </span>
+              <span class="hidden text-ink-muted laptop:inline">10 hrs</span>
+            </div>
+            <div class="ts-availday gap-3" role="group" aria-label="Tuesday">
+              <button type="button" class="ts-switch" role="switch" aria-checked="true" aria-label="Available on Tuesday"></button>
+              <strong class="w-10 font-semibold laptop:w-[110px]"><span class="laptop:hidden">Tue</span><span class="hidden laptop:inline">Tuesday</span></strong>
+              <span class="ts-availday-times gap-3 laptop:flex-none">
+                <button type="button" class="ts-select justify-center laptop:w-[120px]" aria-label="Tuesday start"><span class="flex-none">8:00 AM</span></button>
+                <span aria-hidden="true">–</span>
+                <button type="button" class="ts-select justify-center laptop:w-[120px]" aria-label="Tuesday end"><span class="flex-none">6:00 PM</span></button>
+              </span>
+              <span class="hidden text-ink-muted laptop:inline">10 hrs</span>
+            </div>
+            <div class="ts-availday gap-3" role="group" aria-label="Wednesday">
+              <button type="button" class="ts-switch" role="switch" aria-checked="true" aria-label="Available on Wednesday"></button>
+              <strong class="w-10 font-semibold laptop:w-[110px]"><span class="laptop:hidden">Wed</span><span class="hidden laptop:inline">Wednesday</span></strong>
+              <span class="ts-availday-times gap-3 laptop:flex-none">
+                <button type="button" class="ts-select justify-center laptop:w-[120px]" aria-label="Wednesday start"><span class="flex-none">9:00 AM</span></button>
+                <span aria-hidden="true">–</span>
+                <button type="button" class="ts-select justify-center laptop:w-[120px]" aria-label="Wednesday end"><span class="flex-none">5:00 PM</span></button>
+              </span>
+              <span class="hidden text-ink-muted laptop:inline">8 hrs</span>
+            </div>
+            <div class="ts-availday gap-3" role="group" aria-label="Thursday">
+              <button type="button" class="ts-switch" role="switch" aria-checked="true" aria-label="Available on Thursday"></button>
+              <strong class="w-10 font-semibold laptop:w-[110px]"><span class="laptop:hidden">Thu</span><span class="hidden laptop:inline">Thursday</span></strong>
+              <span class="ts-availday-times gap-3 laptop:flex-none">
+                <button type="button" class="ts-select justify-center laptop:w-[120px]" aria-label="Thursday start"><span class="flex-none">8:00 AM</span></button>
+                <span aria-hidden="true">–</span>
+                <button type="button" class="ts-select justify-center laptop:w-[120px]" aria-label="Thursday end"><span class="flex-none">6:00 PM</span></button>
+              </span>
+              <span class="hidden text-ink-muted laptop:inline">10 hrs</span>
+            </div>
+            <div class="ts-availday gap-3" role="group" aria-label="Friday">
+              <button type="button" class="ts-switch" role="switch" aria-checked="true" aria-label="Available on Friday"></button>
+              <strong class="w-10 font-semibold laptop:w-[110px]"><span class="laptop:hidden">Fri</span><span class="hidden laptop:inline">Friday</span></strong>
+              <span class="ts-availday-times gap-3 laptop:flex-none">
+                <button type="button" class="ts-select justify-center laptop:w-[120px]" aria-label="Friday start"><span class="flex-none">8:00 AM</span></button>
+                <span aria-hidden="true">–</span>
+                <button type="button" class="ts-select justify-center laptop:w-[120px]" aria-label="Friday end"><span class="flex-none">4:00 PM</span></button>
+              </span>
+              <span class="hidden text-ink-muted laptop:inline">8 hrs</span>
+            </div>
+            <div class="ts-availday gap-3" role="group" aria-label="Saturday">
+              <button type="button" class="ts-switch" role="switch" aria-checked="true" aria-label="Available on Saturday"></button>
+              <strong class="w-10 font-semibold laptop:w-[110px]"><span class="laptop:hidden">Sat</span><span class="hidden laptop:inline">Saturday</span></strong>
+              <span class="ts-availday-times gap-3 laptop:flex-none">
+                <button type="button" class="ts-select justify-center laptop:w-[120px]" aria-label="Saturday start"><span class="flex-none">9:00 AM</span></button>
+                <span aria-hidden="true">–</span>
+                <button type="button" class="ts-select justify-center laptop:w-[120px]" aria-label="Saturday end"><span class="flex-none">2:00 PM</span></button>
+              </span>
+              <span class="hidden text-ink-muted laptop:inline">5 hrs</span>
+            </div>
+            <div class="ts-availday ts-availday-off gap-3" role="group" aria-label="Sunday">
+              <button type="button" class="ts-switch" role="switch" aria-checked="false" aria-label="Available on Sunday"></button>
+              <strong class="w-10 font-semibold laptop:w-[110px]"><span class="laptop:hidden">Sun</span><span class="hidden laptop:inline">Sunday</span></strong>
+              <span class="min-w-0 flex-1 text-ink-muted">Day off</span>
+            </div>
+        </div>
+      </form>
+      <div class="hidden items-center gap-3 laptop:flex">
+        <button type="submit" form="weekly-hours" class="ts-btn ts-btn-primary ts-btn-lg w-auto">Save Weekly Hours</button>
+        <a href="./n8-my-availability.html" class="ts-btn ts-btn-ghost ts-btn-lg w-auto">Discard Changes</a>
+      </div>
+    </section>
+
+    <section class="flex flex-col gap-3" aria-labelledby="timeoff-title">
+      <div class="flex items-center gap-3">
+        <div class="flex min-w-0 flex-1 flex-col gap-1">
+          <h2 id="timeoff-title" class="text-title-2">Time Off</h2>
+          <p class="text-small text-ink-muted">Block a whole day or a range of dates.</p>
+        </div>
+        <a href="./n8-add-time-off.html" class="ts-btn ts-btn-sm shrink-0"><!-- @icon plus --> Add Time Off</a>
+      </div>
+      <article class="ts-item">
+        <div class="ts-item-top"><p class="ts-item-title">Fri, 20 Nov</p><span class="ts-badge ts-badge-danger ts-badge-label">Blocked</span></div>
+        <p class="ts-item-meta">Whole day · Personal appointment</p>
+        <p class="ts-item-warn"><!-- @icon circle-alert --> 1 lesson already booked. The office will rebook it.</p>
+        <button type="button" class="ts-btn ts-btn-ghost ts-btn-sm ml-0">Remove</button>
+      </article>
+      <article class="ts-item">
+        <div class="ts-item-top"><p class="ts-item-title">Thu, 24 Dec – Fri, 1 Jan</p><span class="ts-badge ts-badge-danger ts-badge-label">Blocked</span></div>
+        <p class="ts-item-meta">9 days · Holidays</p>
+        <button type="button" class="ts-btn ts-btn-ghost ts-btn-sm ml-0">Remove</button>
+      </article>
+    </section>
+  </div>
+</div>
+<div class="ts-actionbar sticky bottom-16 -mx-4 -mb-8 mt-auto items-center tablet:-mx-6 tablet:-mb-10 laptop:hidden">
+  <p class="w-full max-w-[560px]">You changed Wednesday’s hours</p>
+  <button type="submit" form="weekly-hours" class="ts-btn ts-btn-primary ts-btn-lg max-w-[560px]">Save Weekly Hours</button>
+</div>

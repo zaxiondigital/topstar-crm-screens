@@ -1,0 +1,20 @@
+<!--
+  Auth layout (A1–A4). Mobile: plain white page. Tablet: centred card.
+  Laptop/desktop: AuthBrandPanel (Figma 67:1361) on the left, form centred on the right.
+  Close with the auth-end include.
+-->
+<body class="bg-surface-raised tablet:bg-surface laptop:bg-surface-raised">
+<div class="min-h-dvh laptop:flex">
+  <aside class="sticky top-0 hidden h-dvh w-[560px] shrink-0 flex-col justify-between gap-6 bg-surface-inverse p-12 text-ink-inverse laptop:flex desktop:w-[640px]">
+    <div class="flex items-center gap-3">
+      <img src="../images/logo-star.svg" alt="" width="32" height="32" class="size-8" />
+      <p class="text-title-3 whitespace-nowrap">Top Star Driving School</p>
+    </div>
+    <div class="flex flex-col gap-4">
+      <p class="text-display">Your day, your students and your hours in one place.</p>
+      <p class="text-body opacity-72">See today’s lessons, log them from the car, and keep your availability up to date for the office.</p>
+    </div>
+    <p class="text-small opacity-60">© 2026 Top Star Driving School · Secure CRM access</p>
+  </aside>
+  <main class="flex min-h-dvh flex-1 flex-col tablet:items-center tablet:justify-center tablet:gap-6 tablet:py-16 laptop:py-12">
+    <div class="flex flex-col gap-8 px-4 pt-10 pb-8 tablet:w-[482px] tablet:rounded-xl tablet:border tablet:border-border tablet:bg-surface-raised tablet:p-10 tablet:shadow-md laptop:w-[400px] laptop:rounded-none laptop:border-0 laptop:p-0 laptop:shadow-none">

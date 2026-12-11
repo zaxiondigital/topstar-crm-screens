@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- @include head title="Enter Your Code" -->
+</head>
+<!-- A2 Enter Code (Figma: A2 Enter Code / Mobile 390 46:4572, Tablet 768 46:4730, Laptop 1280 46:4771, Desktop 1440 46:4821) -->
+  <!-- @include auth-flow-start foot="© 2026 Top Star Driving School · Secure CRM access" pt="pt-6" headline="One more step to keep your account safe." sub="Every instructor and staff sign-in is confirmed with a code sent to your email." -->
+      <a href="./a1-sign-in.html" class="ts-btn ts-btn-ghost ts-btn-sm self-start px-0"><!-- @icon chevron-left --> Sign In</a>
+      <div class="flex flex-col gap-2">
+        <h1 class="text-title-1">Enter Your Code</h1>
+        <p class="text-ink-muted">We emailed a 6-digit code to m***@topstardriving.com.</p>
+      </div>
+      <form class="contents" action="./n1-today.html">
+        <div class="flex flex-col gap-2" role="group" aria-labelledby="code-label">
+          <p id="code-label" class="font-semibold">Verification Code</p>
+          <div class="ts-code">
+            <input type="text" inputmode="numeric" maxlength="1" autocomplete="one-time-code" name="d1" aria-label="Digit 1" value="4" />
+            <input type="text" inputmode="numeric" maxlength="1" name="d2" aria-label="Digit 2" value="8" />
+            <input type="text" inputmode="numeric" maxlength="1" name="d3" aria-label="Digit 3" value="2" />
+            <input class="is-focus" type="text" inputmode="numeric" maxlength="1" name="d4" aria-label="Digit 4" value="" />
+            <input type="text" inputmode="numeric" maxlength="1" name="d5" aria-label="Digit 5" value="" />
+            <input type="text" inputmode="numeric" maxlength="1" name="d6" aria-label="Digit 6" value="" />
+          </div>
+          <p class="ts-code-msg"><!-- @icon clock class="size-4 shrink-0" --> Code expires in 9:42</p>
+        </div>
+        <button type="submit" class="ts-btn ts-btn-primary ts-btn-lg">Verify and Sign In</button>
+      </form>
+      <div class="flex flex-col items-start gap-1">
+        <p class="text-small text-ink-muted">Didn’t get it? Check your spam folder.</p>
+        <button type="button" class="ts-btn ts-btn-ghost ts-btn-sm self-start px-0" disabled>Resend Code in 0:45</button>
+      </div>
+<!-- @include auth-flow-end -->
+</html>

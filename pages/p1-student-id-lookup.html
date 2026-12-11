@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- @include head title="Pay Your Course Balance" -->
+</head>
+<!-- P1 Student ID Lookup (Figma: P1 Student ID Lookup / Mobile 390 81:9784, Tablet 768 81:9834, Laptop 1280 81:9882, Desktop 1440 81:9939) -->
+<!-- @include auth-flow-start pt="pt-6" headline="Pay your course balance online." sub="No account needed. See your balance and every payment, then pay by card in a few minutes." foot="© 2026 Top Star Driving School · Secure online payments" -->
+      <img src="../images/logo-full.png" alt="Top Star Driving School" width="148" height="48" class="h-12 w-[148px] object-contain" />
+      <!-- @include pay-stepper s1="is-current" active="1" -->
+      <div class="flex flex-col gap-2">
+        <h1 class="text-title-1">Pay Your Course Balance</h1>
+        <p class="text-ink-muted">Enter your Student ID to see your balance and payment history, and pay online. No account needed.</p>
+      </div>
+      <form class="contents" action="./p1-code-sent.html">
+        <div class="ts-field">
+          <label class="ts-field-label" for="student-id">Student ID</label>
+          <input class="ts-input is-focus" id="student-id" name="student-id" type="text" autocomplete="off" value="TS-2026-0412" aria-describedby="student-id-help" />
+          <p class="ts-field-help" id="student-id-help">It’s on your registration email and on every receipt.</p>
+        </div>
+        <div class="ts-turnstile" role="status">
+          <span class="ts-turnstile-check"><!-- @icon check --></span>
+          <p class="ts-turnstile-text">You’re verified as human</p>
+          <p class="ts-turnstile-brand">Cloudflare</p>
+        </div>
+        <button type="submit" class="ts-btn ts-btn-primary ts-btn-lg">Send Verification Code</button>
+      </form>
+      <div class="flex items-center gap-1">
+        <p class="text-small text-ink-muted">Need help?</p>
+        <a href="mailto:info@topstardriving.com" class="ts-btn ts-btn-ghost ts-btn-sm">Email info@topstardriving.com</a>
+      </div>
+<!-- @include auth-flow-end -->
+</html>

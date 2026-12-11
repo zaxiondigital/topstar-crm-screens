@@ -1,0 +1,18 @@
+/* Sign-in and payment screens (A1–A4, P1–P5): components used only in these screens. */
+
+@layer components {
+  /* Turnstile (Cloudflare widget, as drawn in Figma on P1) */
+  .ts-turnstile { display: flex; align-items: center; gap: var(--space-3); padding: 14px var(--space-4); border: 1px solid var(--border); border-radius: var(--radius-md); background: var(--surface-raised); color: var(--ink); }
+  .ts-turnstile-check { display: inline-flex; align-items: center; justify-content: center; height: 24px; border-radius: 12px; background: var(--success-soft); color: var(--success); }
+  .ts-turnstile-check svg { width: 14px; height: 14px; }
+  .ts-turnstile-text { flex: 1; min-width: 0; font-size: 14px; line-height: 20px; }
+  .ts-turnstile-brand { font-size: 11px; font-weight: 600; color: var(--ink-muted); white-space: nowrap; }
+}
+
+@layer components {
+  /* Result status icon (P4, P5): 64px tinted circle with a 32px icon */
+  .ts-status-icon { width: 64px; height: 64px; border-radius: var(--radius-full); display: inline-flex; align-items: center; justify-content: center; flex: none; }
+  .ts-status-icon svg { width: 32px; height: 32px; }
+  .ts-status-icon-success { background: var(--success-soft); color: var(--success); }
+  .ts-status-icon-warning { background: var(--warning-soft); color: var(--warning); }
+}

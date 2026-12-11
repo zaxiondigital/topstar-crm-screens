@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- @include head title="Lesson History" -->
+</head>
+<!-- N5 Lesson History (Figma: N5 Lesson History / Mobile 390 28:1402, Tablet 768 28:1609, Laptop 1280 28:1800, Desktop 1440 28:2052) -->
+<!-- @include app-shell-start active="log" title="Lesson History" bar="page" back="./n1-today.html" backlabel="Home" pagetitle="Lesson History" laptopback="none" main="i2-main flex flex-col gap-6 px-4 pt-5 pb-8 tablet:px-6 tablet:pt-6 tablet:pb-10 laptop:gap-8 laptop:p-8 desktop:p-10" -->
+      <header class="flex items-center gap-3">
+        <div class="flex min-w-0 flex-1 flex-col gap-1">
+          <h1 class="text-title-1 laptop:text-display"><span class="laptop:hidden">My Lessons</span><span class="hidden laptop:inline">Lesson History</span></h1>
+          <p class="text-ink-muted">6 lessons · 8.5 hrs in November</p>
+        </div>
+        <a href="./n4-log-lesson.html" class="ts-btn ts-btn-sm shrink-0"><!-- @icon plus --> Log Lesson</a>
+      </header>
+
+      <section class="hidden grid-cols-3 gap-4 laptop:grid" aria-label="Summary">
+        <div class="ts-tile"><p class="ts-tile-label">This Month</p><p class="ts-tile-value">8.5h</p><p class="ts-tile-unit">6 lessons</p></div>
+        <div class="ts-tile"><p class="ts-tile-label">Editable Now</p><p class="ts-tile-value">2</p><p class="ts-tile-unit">Edit within 24 hours of logging</p></div>
+        <div class="ts-tile"><p class="ts-tile-label">Students</p><p class="ts-tile-value">5</p><p class="ts-tile-unit">Taught this month</p></div>
+      </section>
+
+      <div class="flex gap-3 tablet:w-[480px] laptop:w-[520px]">
+        <div class="ts-field min-w-0 flex-1">
+          <label class="ts-field-label" for="student">Student</label>
+          <button type="button" id="student" class="ts-select" aria-haspopup="listbox"><!-- @icon users --><span>All Students</span><!-- @icon chevron-down --></button>
+        </div>
+        <div class="ts-field min-w-0 flex-1">
+          <label class="ts-field-label" for="period">Period</label>
+          <button type="button" id="period" class="ts-select" aria-haspopup="listbox"><!-- @icon calendar-days --><span>This Month</span><!-- @icon chevron-down --></button>
+        </div>
+      </div>
+
+      <!-- Mobile/tablet: HistoryItem cards by day -->
+      <div class="flex flex-col gap-6 laptop:hidden">
+        <section class="flex flex-col gap-3" aria-labelledby="d1">
+          <h2 id="d1" class="text-label uppercase text-ink-muted">Today · Thu, 12 Nov</h2>
+          <div class="grid gap-3 tablet:grid-cols-2">
+            <article class="ts-item gap-3">
+              <div class="ts-item-top"><p class="ts-item-title">11:30 AM – 1:00 PM</p><span class="ts-badge ts-badge-warning ts-badge-label"><!-- @icon clock class="size-3.5 shrink-0" --> Editable · 23h left</span></div>
+              <div><h3 class="ts-item-name">Jordan Patel</h3><p class="ts-item-meta">TS-2026-0412</p></div>
+              <p class="ts-item-meta">1.5 hrs · City Turns, Lane Changes</p>
+              <div class="flex"><a href="./n4-log-lesson.html" class="ts-btn">Edit Lesson</a></div>
+            </article>
+            <article class="ts-item gap-3">
+              <div class="ts-item-top"><p class="ts-item-title">9:00 AM – 10:30 AM</p><span class="ts-badge ts-badge-warning ts-badge-label"><!-- @icon clock class="size-3.5 shrink-0" --> Editable · 21h left</span></div>
+              <div><h3 class="ts-item-name">Maya Lin</h3><p class="ts-item-meta">TS-2026-0398</p></div>
+              <p class="ts-item-meta">1.5 hrs · Highway merging, lane discipline</p>
+              <div class="flex"><a href="./n4-log-lesson.html" class="ts-btn">Edit Lesson</a></div>
+            </article>
+          </div>
+        </section>
+        <section class="flex flex-col gap-3" aria-labelledby="d2">
+          <h2 id="d2" class="text-label uppercase text-ink-muted">Thu, 5 Nov</h2>
+          <div class="grid gap-3 tablet:grid-cols-2">
+            <article class="ts-item gap-3">
+              <div class="ts-item-top"><p class="ts-item-title">2:00 PM – 3:30 PM</p><span class="ts-badge ts-badge-label"><!-- @icon lock class="size-3.5 shrink-0" --> Locked</span></div>
+              <div><h3 class="ts-item-name">Jordan Patel</h3><p class="ts-item-meta">TS-2026-0412</p></div>
+              <p class="ts-item-meta">1.5 hrs · City intersections, mirror checks</p>
+              <div class="flex"><a href="./n7-raise-ticket.html" class="ts-btn ts-btn-ghost"><!-- @icon arrow-right --> Request Correction</a></div>
+            </article>
+            <article class="ts-item gap-3">
+              <div class="ts-item-top"><p class="ts-item-title">9:00 AM – 10:00 AM</p><span class="ts-badge ts-badge-label"><!-- @icon lock class="size-3.5 shrink-0" --> Locked</span></div>
+              <div><h3 class="ts-item-name">Ethan Brooks</h3><p class="ts-item-meta">TS-2026-0455</p></div>
+              <p class="ts-item-meta">1.0 hr · Parking basics</p>
+              <div class="flex"><a href="./n7-raise-ticket.html" class="ts-btn ts-btn-ghost"><!-- @icon arrow-right --> Request Correction</a></div>
+            </article>
+          </div>
+        </section>
+        <section class="flex flex-col gap-3" aria-labelledby="d3">
+          <h2 id="d3" class="text-label uppercase text-ink-muted">Tue, 3 Nov</h2>
+          <div class="grid gap-3 tablet:grid-cols-2">
+            <article class="ts-item gap-3">
+              <div class="ts-item-top"><p class="ts-item-title">4:00 PM – 5:30 PM</p><span class="ts-badge ts-badge-label"><!-- @icon lock class="size-3.5 shrink-0" --> Locked</span></div>
+              <div><h3 class="ts-item-name">Sarah Khan</h3><p class="ts-item-meta">TS-2026-0491</p></div>
+              <p class="ts-item-meta">1.5 hrs · Lane changes, shoulder checks</p>
+              <div class="flex"><a href="./n7-raise-ticket.html" class="ts-btn ts-btn-ghost"><!-- @icon arrow-right --> Request Correction</a></div>
+            </article>
+          </div>
+        </section>
+        <section class="flex flex-col gap-3" aria-labelledby="d4">
+          <h2 id="d4" class="text-label uppercase text-ink-muted">Mon, 2 Nov</h2>
+          <div class="grid gap-3 tablet:grid-cols-2">
+            <article class="ts-item gap-3">
+              <div class="ts-item-top"><p class="ts-item-title">10:00 AM – 12:00 PM</p><span class="ts-badge ts-badge-label"><!-- @icon lock class="size-3.5 shrink-0" --> Locked</span></div>
+              <div><h3 class="ts-item-name">Priya Sharma</h3><p class="ts-item-meta">TS-2026-0311</p></div>
+              <p class="ts-item-meta">2.0 hrs · Final G2 mock road test</p>
+              <div class="flex"><a href="./n7-raise-ticket.html" class="ts-btn ts-btn-ghost"><!-- @icon arrow-right --> Request Correction</a></div>
+            </article>
+          </div>
+        </section>
+      </div>
+
+      <!-- Laptop/desktop: HistoryRow table -->
+      <table class="ts-history-table hidden laptop:table">
+        <thead>
+          <tr>
+            <th class="w-[170px]">When</th>
+            <th>Student</th>
+            <th class="w-[92px]">Duration</th>
+            <th>Focus</th>
+            <th class="w-[192px]">Status</th>
+            <th class="w-[206px]"><span class="sr-only">Action</span></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Thu, 12 Nov</strong><small>11:30 AM – 1:00 PM</small></td>
+            <td><strong>Jordan Patel</strong><small>TS-2026-0412</small></td>
+            <td>1.5 hrs</td>
+            <td><small>City Turns, Lane Changes</small></td>
+            <td><span class="ts-badge ts-badge-warning ts-badge-label"><!-- @icon clock class="size-3.5 shrink-0" --> Editable · 23h left</span></td>
+            <td class="text-right"><a href="./n4-log-lesson.html" class="ts-btn ts-btn-sm">Edit Lesson</a></td>
+          </tr>
+          <tr>
+            <td><strong>Thu, 12 Nov</strong><small>9:00 AM – 10:30 AM</small></td>
+            <td><strong>Maya Lin</strong><small>TS-2026-0398</small></td>
+            <td>1.5 hrs</td>
+            <td><small>Highway merging, lane discipline</small></td>
+            <td><span class="ts-badge ts-badge-warning ts-badge-label"><!-- @icon clock class="size-3.5 shrink-0" --> Editable · 21h left</span></td>
+            <td class="text-right"><a href="./n4-log-lesson.html" class="ts-btn ts-btn-sm">Edit Lesson</a></td>
+          </tr>
+          <tr>
+            <td><strong>Thu, 5 Nov</strong><small>2:00 PM – 3:30 PM</small></td>
+            <td><strong>Jordan Patel</strong><small>TS-2026-0412</small></td>
+            <td>1.5 hrs</td>
+            <td><small>City intersections, mirror checks</small></td>
+            <td><span class="ts-badge ts-badge-label"><!-- @icon lock class="size-3.5 shrink-0" --> Locked</span></td>
+            <td class="text-right"><a href="./n7-raise-ticket.html" class="ts-btn ts-btn-ghost ts-btn-sm">Request Correction</a></td>
+          </tr>
+          <tr>
+            <td><strong>Thu, 5 Nov</strong><small>9:00 AM – 10:00 AM</small></td>
+            <td><strong>Ethan Brooks</strong><small>TS-2026-0455</small></td>
+            <td>1.0 hr</td>
+            <td><small>Parking basics</small></td>
+            <td><span class="ts-badge ts-badge-label"><!-- @icon lock class="size-3.5 shrink-0" --> Locked</span></td>
+            <td class="text-right"><a href="./n7-raise-ticket.html" class="ts-btn ts-btn-ghost ts-btn-sm">Request Correction</a></td>
+          </tr>
+          <tr>
+            <td><strong>Tue, 3 Nov</strong><small>4:00 PM – 5:30 PM</small></td>
+            <td><strong>Sarah Khan</strong><small>TS-2026-0491</small></td>
+            <td>1.5 hrs</td>
+            <td><small>Lane changes, shoulder checks</small></td>
+            <td><span class="ts-badge ts-badge-label"><!-- @icon lock class="size-3.5 shrink-0" --> Locked</span></td>
+            <td class="text-right"><a href="./n7-raise-ticket.html" class="ts-btn ts-btn-ghost ts-btn-sm">Request Correction</a></td>
+          </tr>
+          <tr>
+            <td><strong>Mon, 2 Nov</strong><small>10:00 AM – 12:00 PM</small></td>
+            <td><strong>Priya Sharma</strong><small>TS-2026-0311</small></td>
+            <td>2.0 hrs</td>
+            <td><small>Final G2 mock road test</small></td>
+            <td><span class="ts-badge ts-badge-label"><!-- @icon lock class="size-3.5 shrink-0" --> Locked</span></td>
+            <td class="text-right"><a href="./n7-raise-ticket.html" class="ts-btn ts-btn-ghost ts-btn-sm">Request Correction</a></td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="hidden text-small text-ink-muted laptop:block">Lessons lock 24 hours after you log them. To fix a locked lesson, choose Request Correction and the office will review it.</p>
+<!-- @include app-shell-end active="log" -->
+</html>

@@ -1,0 +1,23 @@
+<!-- Sidebar (Figma 11:1092): laptop and desktop only -->
+<aside class="ts-side sticky top-0 hidden h-dvh laptop:flex">
+  <div class="flex flex-col gap-6">
+    <a href="./n1-today.html" class="block w-[148px]"><img src="../images/logo-full.png" alt="Top Star Driving School" width="148" height="48" class="h-12 w-[148px] object-contain" /></a>
+    <nav class="ts-side-nav" aria-label="Main">
+      <a href="./n1-today.html" {{current:today}}><!-- @icon house --> Home</a>
+      <a href="./n2-my-students.html" {{current:students}}><!-- @icon users --> Students</a>
+      <a href="./n4-log-lesson.html" {{current:log}}><!-- @icon circle-plus --> Log Lesson</a>
+      <a href="./n6-my-hours.html" {{current:hours}}><!-- @icon clock --> Hours</a>
+      <a href="./n7-raise-ticket.html" {{current:tickets}}><!-- @icon life-buoy --> Tickets</a>
+      <a href="./n8-my-availability.html" {{current:availability}}><!-- @icon calendar-clock --> Availability</a>
+      <a href="./a6-my-profile.html" {{current:profile}}><!-- @icon user-round --> Profile</a>
+    </nav>
+  </div>
+  <div class="ts-side-user">
+    <a href="./a6-my-profile.html" class="ts-avatar" aria-label="My Profile"><img src="../images/avatar-instructor.svg" alt="" width="64" height="64" class="size-full rounded-full" /></a>
+    <div class="min-w-0 flex-1 whitespace-nowrap">
+      <p class="text-body font-semibold">Mike Thompson</p>
+      <p class="text-small text-ink-muted">Instructor</p>
+    </div>
+    <a href="./a1-sign-in.html" class="text-ink" aria-label="Sign Out"><!-- @icon log-out --></a>
+  </div>
+</aside>
