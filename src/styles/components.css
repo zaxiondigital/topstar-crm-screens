@@ -16,6 +16,10 @@
 .ts-btn-primary:hover { background: var(--brand-red-hover); border-color: var(--brand-red-hover); }
 .ts-btn-ghost { background: transparent; border-color: transparent; color: var(--ink); }
 .ts-btn-ghost:hover { background: var(--surface-sunken); }
+.ts-auth-link:not([disabled]) { transition: color 140ms ease, text-decoration-color 140ms ease; text-decoration-color: transparent; text-underline-offset: 3px; }
+.ts-auth-link:not([disabled]):hover { color: var(--brand-red-text); background: transparent; text-decoration: underline; text-decoration-color: currentColor; }
+.ts-auth-link:not([disabled]):active { color: var(--brand-red-hover); background: transparent; }
+.ts-auth-link:focus-visible { outline: 2px solid var(--focus-ring); outline-offset: 2px; }
 .ts-btn-danger { background: var(--surface-raised); border-color: var(--danger); color: var(--danger); }
 .ts-btn-lg { height: var(--control-lg); width: 100%; padding: 0 var(--space-5); }
 .ts-btn-sm { height: var(--control-sm); padding: 0 var(--space-3); }
