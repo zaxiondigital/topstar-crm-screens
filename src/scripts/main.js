@@ -101,6 +101,24 @@ document.addEventListener('change', (e) => {
   if (href) window.location.href = href;
 });
 
+// Forms in this static prototype only navigate to a canned screen. Prevent the
+// browser's default GET submission so passwords, codes, IDs, and other inputs
+// are never copied into the address bar or browser history.
+document.addEventListener('submit', (event) => {
+  const form = event.target;
+  if (!(form instanceof HTMLFormElement) || event.defaultPrevented || form.method.toLowerCase() !== 'get') return;
+  const action = form.getAttribute('action');
+  if (!action) return;
+  const target = new URL(action, window.location.href);
+  if (target.origin !== window.location.origin) return;
+  event.preventDefault();
+  if (target.pathname === window.location.pathname) {
+    showNotice('This form is a preview; entered values were not sent or saved.');
+    return;
+  }
+  window.location.assign(`${target.pathname}${target.hash}`);
+});
+
 // Six-digit verification codes: enter one digit per box, move focus forward,
 // allow full-code paste/autofill, and support backspace/arrow navigation.
 document.querySelectorAll('.ts-code').forEach((group) => {
@@ -171,6 +189,42 @@ studentFilters.forEach((button) => button.addEventListener('click', () => {
   filterStudents();
 }));
 studentSearch?.addEventListener('input', filterStudents);
+
+// Lesson History controls filter both responsive copies of the lesson list.
+const historyTable = document.querySelector('.ts-history-table');
+const filterLessonHistory = () => {
+  if (!historyTable) return;
+  const student = document.querySelector('#student span')?.textContent.trim() || 'All Students';
+  const studentName = student === 'All Students' ? '' : student.split(' · ')[0].toLowerCase();
+  const period = document.querySelector('#period span')?.textContent.trim() || 'This Month';
+  const ranges = {
+    'This Week': [new Date(2026, 10, 8), new Date(2026, 10, 14)],
+    'Last Week': [new Date(2026, 10, 1), new Date(2026, 10, 7)],
+    'This Month': [new Date(2026, 10, 1), new Date(2026, 10, 30)],
+    'Last Month': [new Date(2026, 9, 1), new Date(2026, 9, 31)],
+    'This Year': [new Date(2026, 0, 1), new Date(2026, 11, 31)],
+  };
+  const range = ranges[period];
+  const matchesDate = (text) => {
+    if (!range) return true;
+    const match = text.match(/\b(\d{1,2})\s+(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\b/i);
+    if (!match) return true;
+    const month = ['jan','feb','mar','apr','may','jun','jul','aug','sep','oct','nov','dec'].indexOf(match[2].toLowerCase());
+    const date = new Date(2026, month, Number(match[1]));
+    return date >= range[0] && date <= range[1];
+  };
+  const matches = (row, dateText = row.textContent) => (!studentName || row.textContent.toLowerCase().includes(studentName)) && matchesDate(dateText);
+  const cards = [...document.querySelectorAll('.ts-item')];
+  cards.forEach((card) => {
+    const dateText = card.closest('section[aria-labelledby^="d"]')?.querySelector('h2')?.textContent || card.textContent;
+    card.hidden = !matches(card, dateText);
+  });
+  document.querySelectorAll('section[aria-labelledby^="d"]').forEach((section) => {
+    section.hidden = ![...section.querySelectorAll('.ts-item')].some((card) => !card.hidden);
+  });
+  historyTable.querySelectorAll('tbody tr').forEach((row) => { row.hidden = !matches(row); });
+};
+if (historyTable) filterLessonHistory();
 
 // Keep availability edits and added time-off entries in this browser preview,
 // so Save/Add behave consistently after returning to the page.
@@ -365,6 +419,7 @@ document.addEventListener('click', (event) => {
         if (label) label.textContent = choice;
         menu.remove();
         listButton.setAttribute('aria-expanded', 'false');
+        if (historyTable && ['student', 'period'].includes(listButton.id)) filterLessonHistory();
         if (listButton.id === 'student') showNotice(`${choice} selected.`);
       });
       menu.append(option);
@@ -599,7 +654,7 @@ if (schedule) {
     const eventCard = event.target.closest('.ts-calevent');
     if (eventCard && !event.target.closest('button')) { openLessonPopup(eventCard); return; }
     const eventBtn = event.target.closest('[data-calendar-event]');
-    if (eventBtn) { openLessonPopup(eventBtn, eventBtn.dataset.date); return; }
+    if (eventBtn) { event.stopPropagation(); openLessonPopup(eventBtn, eventBtn.dataset.date); return; }
     const dateButton = event.target.closest('[data-calendar-date]');
     if (dateButton) { scheduleState.date = new Date(`${dateButton.dataset.calendarDate}T12:00:00`); scheduleState.view = 'Day'; viewButtons.forEach((button) => button.setAttribute('aria-pressed', String(button.textContent.trim() === 'Day'))); renderCalendar(); return; }
     const viewButton = event.target.closest('[aria-label="View"] button');
@@ -647,7 +702,18 @@ document.addEventListener('click', (event) => {
   if (!button) return;
   const label = button.textContent.trim();
   if (/^export csv$/i.test(label)) {
-    const rows = [...document.querySelectorAll('table tr')].map((row) => [...row.querySelectorAll('th,td')].map((cell) => `"${cell.innerText.replaceAll('"', '""').trim()}"`).join(','));
+    let rows = [...document.querySelectorAll('table tr')].map((row) => [...row.querySelectorAll('th,td')].map((cell) => `"${cell.innerText.replaceAll('"', '""').trim()}"`).join(','));
+    if (!rows.length) {
+      const sessions = [...document.querySelectorAll('.ts-session')];
+      if (sessions.length) {
+        const escape = (value) => `"${String(value || '').replaceAll('"', '""').trim()}"`;
+        rows = [['Date', 'Student', 'Session', 'Amount'].map(escape).join(',')];
+        sessions.forEach((session) => {
+          const date = session.closest('.border-b')?.querySelector('.ts-dayhead strong')?.textContent || '';
+          rows.push([date, session.querySelector('strong')?.textContent, session.querySelector('small')?.textContent, session.lastElementChild?.textContent].map(escape).join(','));
+        });
+      }
+    }
     if (!rows.length) return showNotice('There is no table data to export on this page.');
     const link = document.createElement('a');
     link.href = URL.createObjectURL(new Blob([rows.join('\r\n')], { type: 'text/csv' }));
