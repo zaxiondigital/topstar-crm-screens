@@ -46,6 +46,13 @@ a.ts-btn, a:hover { text-decoration: none; }
 .ts-input.is-focus { border: 2px solid var(--focus-ring); padding: 0 11px; }
 .ts-field-help { display: flex; align-items: center; gap: var(--space-1); }
 .ts-field-help svg { width: 16px; height: 16px; flex: none; }
+.ts-password-control { position: relative; }
+.ts-password-control .ts-input { padding-right: 48px; }
+.ts-password-toggle { position: absolute; inset-block: 0; right: 4px; width: 40px; display: inline-flex; align-items: center; justify-content: center; border: 0; border-radius: var(--radius-sm); background: transparent; color: var(--ink-muted); cursor: pointer; }
+.ts-password-toggle:hover { color: var(--ink); }
+.ts-password-toggle:focus-visible { outline: 2px solid var(--focus-ring); outline-offset: -3px; }
+.ts-password-toggle svg { width: 20px; height: 20px; }
+.ts-password-toggle[hidden], .ts-password-toggle svg[hidden] { display: none; }
 
 /* Badge */
 .ts-badge { display: inline-flex; align-items: center; gap: var(--space-1); font-size: 12px; line-height: 16px; font-weight: 600; padding: 4px var(--space-2); border-radius: var(--radius-sm); background: var(--surface-sunken); color: var(--ink-muted); }

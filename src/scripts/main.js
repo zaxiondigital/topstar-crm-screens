@@ -21,6 +21,30 @@ document.addEventListener('click', (e) => {
   }
 });
 
+// Sign-in password visibility control appears once the user enters a password.
+document.querySelectorAll('[data-password-toggle]').forEach((button) => {
+  const input = button.closest('.ts-password-control')?.querySelector('input[type="password"], input[type="text"]');
+  const eye = button.querySelector('[data-password-eye]');
+  const eyeOff = button.querySelector('[data-password-eye-off]');
+  if (!input) return;
+  const sync = () => {
+    button.hidden = !input.value;
+    if (!input.value && input.type === 'text') input.type = 'password';
+    const visible = input.type === 'text';
+    button.setAttribute('aria-pressed', String(visible));
+    button.setAttribute('aria-label', visible ? 'Hide password' : 'Show password');
+    if (eye) eye.hidden = visible;
+    if (eyeOff) eyeOff.hidden = !visible;
+  };
+  input.addEventListener('input', sync);
+  button.addEventListener('click', () => {
+    input.type = input.type === 'password' ? 'text' : 'password';
+    sync();
+    input.focus();
+  });
+  sync();
+});
+
 // Branch switcher: opens its menu; picking a branch updates the button.
 document.addEventListener('click', (e) => {
   const button = e.target.closest('[data-branch-button]');
