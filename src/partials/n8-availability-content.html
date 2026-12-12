@@ -10,7 +10,7 @@
         <h2 id="weekly-title" class="text-title-2">Weekly Hours</h2>
         <p class="text-small text-ink-muted">Repeats every week · 51 hrs over 6 days</p>
       </div>
-      <form id="weekly-hours" action="./n8-my-availability.html" class="ts-card px-4 py-1 laptop:rounded-none laptop:border-0 laptop:p-0 laptop:shadow-none">
+      <div class="ts-card px-4 py-1 laptop:rounded-none laptop:border-0 laptop:p-0 laptop:shadow-none">
         <div class="ts-availdays">
             <div class="ts-availday gap-3" role="group" aria-label="Monday">
               <button type="button" class="ts-switch" role="switch" aria-checked="true" aria-label="Available on Monday"></button>
@@ -84,10 +84,6 @@
               <span class="hidden text-ink-muted laptop:inline" data-day-hours></span>
             </div>
         </div>
-      </form>
-      <div class="hidden items-center gap-3 laptop:flex">
-        <button type="submit" form="weekly-hours" class="ts-btn ts-btn-primary ts-btn-lg w-auto">Save Weekly Hours</button>
-        <a href="./n8-my-availability.html" class="ts-btn ts-btn-ghost ts-btn-lg w-auto">Discard Changes</a>
       </div>
     </section>
 
@@ -117,8 +113,4 @@
       </article>
     </section>
   </div>
-</div>
-<div class="ts-actionbar sticky bottom-16 -mx-4 -mb-8 mt-auto items-center tablet:-mx-6 tablet:-mb-10 laptop:hidden">
-  <p class="w-full max-w-[560px]">You changed Wednesday’s hours</p>
-  <button type="submit" form="weekly-hours" class="ts-btn ts-btn-primary ts-btn-lg max-w-[560px]">Save Weekly Hours</button>
 </div>
