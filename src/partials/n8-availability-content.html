@@ -75,7 +75,13 @@
             <div class="ts-availday ts-availday-off gap-3" role="group" aria-label="Sunday">
               <button type="button" class="ts-switch" role="switch" aria-checked="false" aria-label="Available on Sunday"></button>
               <strong class="w-10 font-semibold laptop:w-[110px]"><span class="laptop:hidden">Sun</span><span class="hidden laptop:inline">Sunday</span></strong>
-              <span class="min-w-0 flex-1 text-ink-muted">Day off</span>
+              <span class="min-w-0 flex-1 text-ink-muted" data-day-off-label>Day off</span>
+              <span class="ts-availday-times hidden gap-3 laptop:flex-none" hidden>
+                <button type="button" class="ts-select justify-center laptop:w-[120px]" aria-label="Sunday start"><span class="flex-none">9:00 AM</span></button>
+                <span aria-hidden="true">–</span>
+                <button type="button" class="ts-select justify-center laptop:w-[120px]" aria-label="Sunday end"><span class="flex-none">2:00 PM</span></button>
+              </span>
+              <span class="hidden text-ink-muted laptop:inline" data-day-hours></span>
             </div>
         </div>
       </form>
