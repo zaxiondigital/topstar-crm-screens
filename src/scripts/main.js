@@ -265,7 +265,7 @@ if (timeOffForm) timeOffForm.addEventListener('submit', () => {
   const oneDay = timeOffModes.some((button) => /one day/i.test(button.textContent) && button.getAttribute('aria-pressed') === 'true');
   const from = document.querySelector('#from span')?.textContent || 'Selected date';
   const to = oneDay ? from : document.querySelector('#to span')?.textContent || from;
-  values.push({ id: `${Date.now()}`, from, to, reason: document.querySelector('#reason')?.value || '' });
+  values.push({ id: `${Date.now()}`, from, to, reason: document.querySelector('#reason')?.value || '', status: 'in-review' });
   localStorage.setItem('topstar-timeoff-preview', JSON.stringify(values));
 });
 
@@ -277,7 +277,10 @@ try {
     const extra = document.createElement('article');
     extra.className = 'ts-item';
     extra.dataset.timeOffId = item.id;
-    extra.innerHTML = `<div class="ts-item-top"><p class="ts-item-title"></p><span class="ts-badge ts-badge-danger ts-badge-label">Blocked</span></div><p class="ts-item-meta"></p><button type="button" class="ts-btn ts-btn-ghost ts-btn-sm ml-0">Remove</button>`;
+    const status = ['approved', 'in-review', 'cancelled'].includes(item.status) ? item.status : 'in-review';
+    const statusLabels = { approved: 'Approved', 'in-review': 'In Review', cancelled: 'Cancelled' };
+    extra.innerHTML = `<div class="ts-item-top"><p class="ts-item-title"></p><span class="ts-badge ts-badge-${status === 'in-review' ? 'pending' : status} ts-badge-label"></span></div><p class="ts-item-meta"></p><button type="button" class="ts-btn ts-btn-ghost ts-btn-sm ml-0 px-0 self-start">Remove</button>`;
+    extra.querySelector('.ts-badge').textContent = statusLabels[status];
     extra.querySelector('.ts-item-title').textContent = item.from === item.to ? item.from : `${item.from} – ${item.to}`;
     extra.querySelector('.ts-item-meta').textContent = item.reason || 'Time off';
     timeOffList?.append(extra);
