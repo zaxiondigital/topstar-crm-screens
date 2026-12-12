@@ -59,9 +59,9 @@ a.ts-btn, a:hover { text-decoration: none; }
 .ts-badge-brand { background: var(--brand-red-soft); color: var(--brand-red-text); }
 .ts-badge-live { background: var(--surface-sunken); color: var(--ink); }
 .ts-badge-live::before { content: ""; width: 8px; height: 8px; margin: 0 3px; border-radius: 50%; background: var(--success); flex: none; }
-.ts-badge-success { background: var(--success-soft); color: var(--success); }
-.ts-badge-warning { background: var(--warning-soft); color: var(--warning); }
-.ts-badge-danger { background: var(--danger-soft); color: var(--danger); }
+.ts-badge-success, .ts-badge-approved { background: var(--success-soft); color: var(--success); }
+.ts-badge-warning, .ts-badge-pending { background: var(--warning-soft); color: var(--warning); }
+.ts-badge-danger, .ts-badge-cancelled { background: var(--danger-soft); color: var(--danger); }
 .ts-badge-info { background: var(--info-soft); color: var(--info); }
 .ts-badge svg { width: 14px; height: 14px; }
 /* Status badge text uses Text/Label (uppercase, 0.04em) */

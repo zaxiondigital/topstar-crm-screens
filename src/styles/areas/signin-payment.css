@@ -15,4 +15,5 @@
   .ts-status-icon svg { width: 32px; height: 32px; }
   .ts-status-icon-success { background: var(--success-soft); color: var(--success); }
   .ts-status-icon-warning { background: var(--warning-soft); color: var(--warning); }
+  .ts-status-icon-danger, .ts-status-icon-cancelled { background: var(--danger-soft); color: var(--danger); }
 }
