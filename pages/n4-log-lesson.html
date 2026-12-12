@@ -89,9 +89,16 @@
                     <div class="ts-progress-track"><div class="ts-progress-fill" style="width: 60%"></div></div>
                   </div>
                   <p class="text-body font-semibold">After this lesson: <span data-hours-after="6.0">7.5</span> of 10.0 hrs</p>
-                  <div class="flex flex-col gap-1">
-                    <p class="text-label text-ink-muted uppercase">Last Lesson · Thu, 5 Nov</p>
-                    <p class="text-small">Good mirror checks. Next time: left turns at busy intersections.</p>
+                  <div class="flex flex-col gap-2" data-lesson-log-preview>
+                    <div class="flex flex-col gap-1">
+                      <p class="text-label text-ink-muted uppercase" data-lesson-log-date>Last Lesson · Thu, 5 Nov</p>
+                      <p class="text-small" data-lesson-log-notes>Good mirror checks. Next time: left turns at busy intersections.</p>
+                    </div>
+                    <div class="flex items-center justify-between gap-2">
+                      <button type="button" class="ts-btn ts-btn-sm size-10 p-0" data-lesson-log-prev aria-label="Previous lesson log" disabled><!-- @icon chevron-left --></button>
+                      <span class="text-small text-ink-muted" data-lesson-log-position aria-live="polite">1 of 2 logs</span>
+                      <button type="button" class="ts-btn ts-btn-sm size-10 p-0" data-lesson-log-next aria-label="Next lesson log"><!-- @icon chevron-right --></button>
+                    </div>
                   </div>
                 </div>
                 <div class="ts-notice ts-notice-info"><!-- @icon circle-alert --><p>You can edit this lesson for 24 hours after you submit it. After that, raise a ticket.</p></div>

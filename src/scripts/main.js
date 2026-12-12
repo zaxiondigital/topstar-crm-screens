@@ -95,6 +95,33 @@ if (times) {
   update();
 }
 
+// Log Lesson summary card: browse the sample student's recent lesson logs.
+const lessonLogPreview = document.querySelector('[data-lesson-log-preview]');
+if (lessonLogPreview) {
+  const logs = [
+    { date: 'Thu, 5 Nov', notes: 'Good mirror checks. Next time: left turns at busy intersections.' },
+    { date: 'Thu, 12 Nov', notes: 'City Turns, Lane Changes · 1.5 hrs logged.' },
+  ];
+  let currentLog = 0;
+  const previous = lessonLogPreview.querySelector('[data-lesson-log-prev]');
+  const next = lessonLogPreview.querySelector('[data-lesson-log-next]');
+  const renderLog = () => {
+    const log = logs[currentLog];
+    lessonLogPreview.querySelector('[data-lesson-log-date]').textContent = `${currentLog === 0 ? 'Last Lesson' : 'Lesson Log'} · ${log.date}`;
+    lessonLogPreview.querySelector('[data-lesson-log-notes]').textContent = log.notes;
+    lessonLogPreview.querySelector('[data-lesson-log-position]').textContent = `${currentLog + 1} of ${logs.length} logs`;
+    previous.disabled = currentLog === 0;
+    next.disabled = currentLog === logs.length - 1;
+  };
+  previous.addEventListener('click', () => {
+    if (currentLog > 0) { currentLog -= 1; renderLog(); }
+  });
+  next.addEventListener('click', () => {
+    if (currentLog < logs.length - 1) { currentLog += 1; renderLog(); }
+  });
+  renderLog();
+}
+
 // Payment amount (P3): choosing the other option opens its page.
 document.addEventListener('change', (e) => {
   const href = e.target.closest('input[data-href]')?.dataset.href;
